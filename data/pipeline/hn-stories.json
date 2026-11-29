@@ -1,142 +1,142 @@
 [
   {
-    "title": "LA schools block Google's AI features, consider dropping tech giant's products",
-    "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+    "title": "How much should you let AI code for you in 2026?",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-11-28T14:56:01Z"
+    "createdAt": "2026-11-29T14:46:54Z"
   },
   {
-    "title": "Ask HN: Who is still worried about copyright issues with AI generated code?",
-    "url": "",
+    "title": "Understanding and Building an AI Agent",
+    "url": "https://vinithavn.substack.com/p/understanding-and-building-an-ai",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-11-28T14:53:41Z"
+    "createdAt": "2026-11-29T14:36:43Z"
   },
   {
-    "title": "Show HN: Free check of whether AI assistants recommend your brand",
-    "url": "https://geo.modelfold.ai/",
+    "title": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
+    "url": "https://github.com/hkedia08/tradegate",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-11-28T14:53:33Z"
+    "createdAt": "2026-11-29T14:33:00Z"
   },
   {
-    "title": "Russian Orthodox Church Patriarch Kirill Calls on Christians to Tame AI",
-    "url": "https://www.washingtonpost.com/world/2026/11/05/paraguays-president-out-after-bank-implosion-freezes-millions-accounts/",
+    "title": "Prism CSS – Client-side inspector for clean Tailwind, design tokens and AI specs",
+    "url": "https://prism-css.drops.sh",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-11-28T14:53:00Z"
+    "createdAt": "2026-11-29T14:32:55Z"
   },
   {
-    "title": "Physics Breakthrough Simulator",
-    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-    "points": 5,
-    "numComments": 0,
-    "createdAt": "2026-11-28T14:52:45Z"
-  },
-  {
-    "title": "Show HN: Orion game launcher, one app to rule them all",
-    "url": "https://orion-launcher.com/en/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-11-28T14:52:18Z"
-  },
-  {
-    "title": "AI Isn't That Dangerous",
-    "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-11-28T14:42:41Z"
-  },
-  {
-    "title": "GitHub – SeanFDZ/Agentbridge: Let AI Agents Control Classic Mac OS",
-    "url": "https://github.com/SeanFDZ/agentbridge",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-11-28T14:36:57Z"
-  },
-  {
-    "title": "Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI",
-    "url": "https://github.com/switchupcb/food",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-11-28T14:24:55Z"
-  },
-  {
-    "title": "Show HN: DashPrompts – describe a dashboard, get a working Power BI file",
-    "url": "https://dashprompts.com/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-11-28T14:11:39Z"
-  },
-  {
-    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "points": 11,
-    "numComments": 3,
-    "createdAt": "2026-11-28T14:09:39Z"
-  },
-  {
-    "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-    "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-    "points": 11,
+    "title": "Google Antigravity and Gemini Neon: What Gets Accounts Banned",
+    "url": "https://flaviocopes.com/google-ai-account-bans/",
+    "points": 3,
     "numComments": 2,
-    "createdAt": "2026-11-28T14:06:19Z"
+    "createdAt": "2026-11-29T14:07:27Z"
   },
   {
-    "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
-    "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
-    "points": 2,
+    "title": "Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)",
+    "url": "https://arachnode-gateway.onrender.com/challenge",
+    "points": 1,
     "numComments": 0,
-    "createdAt": "2026-11-28T14:02:10Z"
+    "createdAt": "2026-11-29T14:03:27Z"
   },
   {
-    "title": "Show HN: MCP server to make LLMs duel",
+    "title": "A free clone of the Vast.ai front end/back end system",
+    "url": "https://github.com/0xSufi/vastre",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-11-29T14:00:58Z"
+  },
+  {
+    "title": "Ask HN: Do Japanese entrepreneurs have a chance to succeed in US market?",
     "url": "",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-11-28T13:57:50Z"
+    "createdAt": "2026-11-29T13:49:40Z"
   },
   {
-    "title": "LangChain DevContainer",
-    "url": "https://github.com/langchain-ai/langchain/tree/master/.devcontainer",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-11-28T13:30:21Z"
-  },
-  {
-    "title": "Ask HN: Is anyone using Gemini Live (3.8) in scaled production",
-    "url": "",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-11-28T13:25:08Z"
-  },
-  {
-    "title": "My AI-Voice I am the F AI voice assistant",
-    "url": "https://github.com/FLEYRULLET/FLEYRULLET",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-11-28T13:15:16Z"
-  },
-  {
-    "title": "Mailfact – DMARC you can curl, grep, and give to your AI",
-    "url": "https://mailfact.app/",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-11-28T13:08:05Z"
-  },
-  {
-    "title": "We run 100s of AI agents – here are the most common cyber attacks",
-    "url": "https://getjavo.com/articles/ai-agent-attacks-what-we-saw/",
+    "title": "$6.6B Data Center Loan Stalls in Malaysia as Banks Review Chinese AI Tenants",
+    "url": "https://asiaai.fyi/bridge-data-centres-delays-loan-us-ai-curbs/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-11-28T12:36:27Z"
+    "createdAt": "2026-11-29T13:46:37Z"
   },
   {
-    "title": "Show HN: Folio – Share your notes with the AI you use. For Free",
-    "url": "https://folio-eta-bay-59.vercel.app",
+    "title": "Kamkaj App New",
+    "url": "https://play.google.com/store/apps/details?id=com.aistudio.kaamkaaj.app&hl=en_US",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-11-28T12:28:38Z"
+    "createdAt": "2026-11-29T13:45:23Z"
+  },
+  {
+    "title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
+    "url": "https://github.com/JustVugg/bunshin",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-11-29T13:45:10Z"
+  },
+  {
+    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "url": "https://pequalnp.com/pnp",
+    "points": 51,
+    "numComments": 37,
+    "createdAt": "2026-11-29T13:43:04Z"
+  },
+  {
+    "title": "Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU",
+    "url": "https://github.com/adventists-ai/sophon-realtime",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-11-29T13:41:41Z"
+  },
+  {
+    "title": "OpenBot: Run a team of AI agents on your computer",
+    "url": "https://openbot.run/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-11-29T13:37:11Z"
+  },
+  {
+    "title": "Thoughts on AI-Driven Development",
+    "url": "https://sharatnair.com/posts/ai-driven-development/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-11-29T13:27:10Z"
+  },
+  {
+    "title": "Shorter Prompts Cost More: The Prompt Caching Trap in Coding Agents",
+    "url": "https://thegit.ai/blog/when-a-shorter-prompt-costs-more",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-11-29T13:11:00Z"
+  },
+  {
+    "title": "Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents",
+    "url": "https://github.com/retvest/RIL",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-11-29T12:59:52Z"
+  },
+  {
+    "title": "160km TCP/IP over the air link with LinHT",
+    "url": "https://m17project.org/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-11-29T12:59:16Z"
+  },
+  {
+    "title": "Google halts 'illegal construction' of Belgian AI data centre",
+    "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-11-29T12:42:50Z"
+  },
+  {
+    "title": "Air-Supported Structure",
+    "url": "https://en.wikipedia.org/wiki/Air-supported_structure",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-11-29T12:16:24Z"
   }
 ]

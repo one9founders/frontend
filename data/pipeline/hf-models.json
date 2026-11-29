@@ -1,352 +1,352 @@
 [
   {
     "id": "thinkingmachines/Inkling-2-Mini",
-    "downloads": 177012,
-    "likes": 6542,
+    "downloads": 211843,
+    "likes": 6684,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-11-24T18:23:36.000Z"
   },
   {
     "id": "unsloth/Inkling-2-Mini-GGUF",
-    "downloads": 3621301,
-    "likes": 1645,
+    "downloads": 3926671,
+    "likes": 1717,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-11-23T16:29:50.000Z"
   },
   {
-    "id": "SulphurAI/Sulphur-3",
-    "downloads": 759937,
-    "likes": 1410,
-    "pipeline_tag": "",
-    "lastModified": "2026-11-21T09:16:45.000Z"
-  },
-  {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "downloads": 473980,
-    "likes": 677,
+    "downloads": 554366,
+    "likes": 789,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-11-24T21:12:50.000Z"
   },
   {
-    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "downloads": 1297386,
-    "likes": 1062,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-27T18:44:10.000Z"
+    "id": "SulphurAI/Sulphur-3",
+    "downloads": 888085,
+    "likes": 1483,
+    "pipeline_tag": "",
+    "lastModified": "2026-11-21T09:16:45.000Z"
   },
   {
-    "id": "inworld/voice-isolator",
-    "downloads": 22810,
-    "likes": 1023,
-    "pipeline_tag": "audio-to-audio",
-    "lastModified": "2026-11-14T02:14:37.000Z"
+    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "downloads": 1470331,
+    "likes": 1121,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-29T02:53:56.000Z"
   },
   {
     "id": "Lightricks/LTX-2.5",
-    "downloads": 3088512,
-    "likes": 13787,
+    "downloads": 3063511,
+    "likes": 13912,
     "pipeline_tag": "image-to-video",
     "lastModified": "2026-11-26T10:57:37.000Z"
   },
   {
+    "id": "inworld/voice-isolator",
+    "downloads": 25148,
+    "likes": 1059,
+    "pipeline_tag": "audio-to-audio",
+    "lastModified": "2026-11-14T02:14:37.000Z"
+  },
+  {
     "id": "llamaindex/OCRia-nano-1",
-    "downloads": 9982,
-    "likes": 379,
+    "downloads": 12632,
+    "likes": 426,
     "pipeline_tag": "image-to-text",
     "lastModified": "2026-11-27T20:22:11.000Z"
   },
   {
-    "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "downloads": 2042,
-    "likes": 354,
-    "pipeline_tag": "text-to-image",
-    "lastModified": "2026-11-25T18:57:56.000Z"
-  },
-  {
     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "downloads": 97896,
-    "likes": 318,
+    "downloads": 139677,
+    "likes": 388,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-11-26T21:53:17.000Z"
   },
   {
-    "id": "strata-engine/Inkling-2-Mini-Strata",
-    "downloads": 5018,
-    "likes": 318,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-26T19:24:32.000Z"
-  },
-  {
-    "id": "sand-ai/MAGI-2-preview",
-    "downloads": 0,
-    "likes": 386,
-    "pipeline_tag": "image-text-to-video",
-    "lastModified": "2026-08-05T09:15:12.000Z"
+    "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "downloads": 2331,
+    "likes": 403,
+    "pipeline_tag": "text-to-image",
+    "lastModified": "2026-11-25T18:57:56.000Z"
   },
   {
     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-    "downloads": 974,
-    "likes": 230,
+    "downloads": 1744,
+    "likes": 337,
     "pipeline_tag": "image-to-image",
-    "lastModified": "2026-11-25T15:15:00.000Z"
+    "lastModified": "2026-11-28T22:46:57.000Z"
   },
   {
     "id": "apple/DepthPro2",
     "downloads": 0,
-    "likes": 1372,
+    "likes": 1400,
     "pipeline_tag": "depth-estimation",
     "lastModified": "2026-11-20T11:28:24.000Z"
   },
   {
     "id": "baidu/ERNIE-5.5-Flash-Preview",
-    "downloads": 3585,
-    "likes": 399,
+    "downloads": 4711,
+    "likes": 435,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-11-24T07:17:13.000Z"
   },
   {
-    "id": "Qwen/Qwen3.8-27B",
-    "downloads": 5595700,
-    "likes": 21957,
+    "id": "strata-engine/Inkling-2-Mini-Strata",
+    "downloads": 5571,
+    "likes": 362,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-07T04:42:17.000Z"
-  },
-  {
-    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-    "downloads": 22971,
-    "likes": 351,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-11-23T06:07:16.000Z"
-  },
-  {
-    "id": "inclusionAI/Ling-3.2-air",
-    "downloads": 2797,
-    "likes": 310,
-    "pipeline_tag": "",
-    "lastModified": "2026-11-24T08:31:31.000Z"
-  },
-  {
-    "id": "Lakonik/pi-H3",
-    "downloads": 110842,
-    "likes": 375,
-    "pipeline_tag": "image-text-to-video",
-    "lastModified": "2026-11-21T12:10:13.000Z"
+    "lastModified": "2026-11-26T19:24:32.000Z"
   },
   {
     "id": "ai-sage/GigaChat4-708B-A41B",
-    "downloads": 644,
-    "likes": 123,
+    "downloads": 889,
+    "likes": 151,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-11-27T12:49:19.000Z"
   },
   {
-    "id": "facebook/sam-3d-body-dinov3",
-    "downloads": 22313,
-    "likes": 2189,
-    "pipeline_tag": "",
-    "lastModified": "2025-12-10T18:45:19.000Z"
+    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "downloads": 25915,
+    "likes": 387,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-11-23T06:07:16.000Z"
   },
   {
-    "id": "Sentinel7/h3",
+    "id": "Qwen/Qwen3.8-27B",
+    "downloads": 5507087,
+    "likes": 22024,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-07T04:42:17.000Z"
+  },
+  {
+    "id": "inclusionAI/Ling-3.2-air",
+    "downloads": 3077,
+    "likes": 337,
+    "pipeline_tag": "",
+    "lastModified": "2026-11-24T08:31:31.000Z"
+  },
+  {
+    "id": "sand-ai/MAGI-2-preview",
     "downloads": 0,
-    "likes": 2289,
-    "pipeline_tag": "",
-    "lastModified": "2026-11-26T23:17:41.000Z"
-  },
-  {
-    "id": "black-forest-labs/flux-3-image-klein-comfy",
-    "downloads": 830099,
-    "likes": 4805,
-    "pipeline_tag": "image-to-image",
-    "lastModified": "2026-11-19T14:15:46.000Z"
+    "likes": 429,
+    "pipeline_tag": "image-text-to-video",
+    "lastModified": "2026-08-05T09:15:12.000Z"
   },
   {
     "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
-    "downloads": 39569,
-    "likes": 255,
+    "downloads": 43939,
+    "likes": 291,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-11-25T04:13:20.000Z"
   },
   {
-    "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-    "downloads": 636548,
-    "likes": 1071,
-    "pipeline_tag": "text-to-image",
-    "lastModified": "2026-11-23T01:41:20.000Z"
-  },
-  {
-    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
-    "downloads": 4528,
-    "likes": 1201,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-27T13:38:26.000Z"
-  },
-  {
-    "id": "ai-sage/GigaChat4-37B-A4B",
-    "downloads": 815,
-    "likes": 106,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-11-27T12:49:32.000Z"
-  },
-  {
-    "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-    "downloads": 1956180,
-    "likes": 4482,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-24T04:17:40.000Z"
-  },
-  {
-    "id": "facebook/sam3",
-    "downloads": 1710912,
-    "likes": 8399,
-    "pipeline_tag": "mask-generation",
-    "lastModified": "2025-11-20T22:05:08.000Z"
-  },
-  {
-    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "downloads": 552769,
-    "likes": 6829,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-10T02:22:56.000Z"
-  },
-  {
-    "id": "sensenova/SenseNova-Loop-9B",
-    "downloads": 4591,
-    "likes": 823,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-20T05:34:36.000Z"
-  },
-  {
-    "id": "KRAFTON/Raon-1-mini",
-    "downloads": 1951,
-    "likes": 207,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-11-27T08:43:43.000Z"
-  },
-  {
-    "id": "inclusionAI/LingSante-3.1-flash",
-    "downloads": 2606,
-    "likes": 256,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-11-23T09:55:51.000Z"
-  },
-  {
-    "id": "Aleph-Alpha/Kolibri-1.1",
-    "downloads": 2072,
-    "likes": 222,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-11-24T10:51:37.000Z"
-  },
-  {
-    "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-    "downloads": 4711632,
-    "likes": 2744,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-15T22:14:39.000Z"
-  },
-  {
-    "id": "inclusionAI/Ming-Image-0.2-Design",
-    "downloads": 714,
-    "likes": 187,
-    "pipeline_tag": "text-to-image",
-    "lastModified": "2026-11-26T12:14:19.000Z"
-  },
-  {
-    "id": "Alissonerdx/TE-PK-Minimax-H3",
-    "downloads": 6198,
-    "likes": 89,
+    "id": "facebook/sam-3d-body-dinov3",
+    "downloads": 22652,
+    "likes": 2246,
     "pipeline_tag": "",
-    "lastModified": "2026-11-28T14:53:55.000Z"
-  },
-  {
-    "id": "tencent/Hy4-flash",
-    "downloads": 13848,
-    "likes": 784,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-26T07:45:12.000Z"
-  },
-  {
-    "id": "thinkingmachines/Inkling-2-Small",
-    "downloads": 111424,
-    "likes": 1569,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-20T14:09:59.000Z"
+    "lastModified": "2025-12-10T18:45:19.000Z"
   },
   {
     "id": "higurashi-ai/Haru-4B",
-    "downloads": 11170,
-    "likes": 1085,
+    "downloads": 11803,
+    "likes": 1181,
     "pipeline_tag": "audio-to-audio",
     "lastModified": "2026-11-13T01:22:38.000Z"
   },
   {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "downloads": 827872,
+    "likes": 4869,
+    "pipeline_tag": "image-to-image",
+    "lastModified": "2026-11-19T14:15:46.000Z"
+  },
+  {
+    "id": "inclusionAI/Ming-Image-0.2-Design",
+    "downloads": 923,
+    "likes": 248,
+    "pipeline_tag": "text-to-image",
+    "lastModified": "2026-11-26T12:14:19.000Z"
+  },
+  {
+    "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+    "downloads": 1976924,
+    "likes": 4524,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-24T04:17:40.000Z"
+  },
+  {
+    "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "downloads": 677672,
+    "likes": 1114,
+    "pipeline_tag": "text-to-image",
+    "lastModified": "2026-11-23T01:41:20.000Z"
+  },
+  {
+    "id": "facebook/sam3",
+    "downloads": 1675720,
+    "likes": 8470,
+    "pipeline_tag": "mask-generation",
+    "lastModified": "2025-11-20T22:05:08.000Z"
+  },
+  {
+    "id": "inclusionAI/LingSante-3.1-flash",
+    "downloads": 2813,
+    "likes": 286,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-11-23T09:55:51.000Z"
+  },
+  {
+    "id": "KRAFTON/Raon-1-mini",
+    "downloads": 2243,
+    "likes": 233,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-11-27T08:43:43.000Z"
+  },
+  {
+    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
+    "downloads": 4726,
+    "likes": 1230,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-27T13:38:26.000Z"
+  },
+  {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "downloads": 553656,
+    "likes": 6886,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-10T02:22:56.000Z"
+  },
+  {
+    "id": "Aleph-Alpha/Kolibri-1.1",
+    "downloads": 2357,
+    "likes": 239,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-11-24T10:51:37.000Z"
+  },
+  {
+    "id": "Sentinel7/h3",
+    "downloads": 0,
+    "likes": 2337,
+    "pipeline_tag": "",
+    "lastModified": "2026-11-26T23:17:41.000Z"
+  },
+  {
+    "id": "Lakonik/pi-H3",
+    "downloads": 119970,
+    "likes": 405,
+    "pipeline_tag": "image-text-to-video",
+    "lastModified": "2026-11-21T12:10:13.000Z"
+  },
+  {
+    "id": "sensenova/SenseNova-Loop-9B",
+    "downloads": 4863,
+    "likes": 856,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-20T05:34:36.000Z"
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "downloads": 4732665,
+    "likes": 2787,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-15T22:14:39.000Z"
+  },
+  {
     "id": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-    "downloads": 37934,
-    "likes": 172,
+    "downloads": 46420,
+    "likes": 209,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-11-24T22:27:07.000Z"
   },
   {
-    "id": "MemTensor/MemT-1.0-Pro",
-    "downloads": 1718,
-    "likes": 179,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-11-21T11:33:21.000Z"
-  },
-  {
-    "id": "MiniMaxAI/MiniMax-H3",
-    "downloads": 5974796,
-    "likes": 7449,
-    "pipeline_tag": "image-text-to-video",
-    "lastModified": "2026-11-24T04:56:04.000Z"
-  },
-  {
-    "id": "TenStrip/10Eros-Max",
-    "downloads": 0,
-    "likes": 1246,
-    "pipeline_tag": "image-text-to-video",
-    "lastModified": "2026-11-27T22:38:04.000Z"
-  },
-  {
-    "id": "inclusionAI/LingSante-3.1-air-VL",
-    "downloads": 5790,
-    "likes": 197,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-22T17:03:07.000Z"
-  },
-  {
-    "id": "llamaindex/OCRia-1",
-    "downloads": 1554,
-    "likes": 165,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-25T00:52:03.000Z"
-  },
-  {
     "id": "pyannote/speaker-diarization-community-1",
-    "downloads": 4724320,
-    "likes": 5254,
+    "downloads": 4691884,
+    "likes": 5313,
     "pipeline_tag": "automatic-speech-recognition",
     "lastModified": "2025-09-29T08:43:24.000Z"
   },
   {
-    "id": "nokeepai/Inkling-2-Mini-Unbound-GGUF",
-    "downloads": 201324,
-    "likes": 160,
+    "id": "inclusionAI/LingSante-3.1-air-VL",
+    "downloads": 5966,
+    "likes": 222,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-27T05:41:24.000Z"
+    "lastModified": "2026-11-22T17:03:07.000Z"
   },
   {
-    "id": "OpenUncensored/Inkling-2-Mini-Uncensored",
-    "downloads": 6012,
-    "likes": 401,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-11-21T05:47:02.000Z"
+    "id": "MemTensor/MemT-1.0-Pro",
+    "downloads": 1980,
+    "likes": 220,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-11-21T11:33:21.000Z"
   },
   {
-    "id": "unsloth/Qwen3.8-27B-GGUF",
-    "downloads": 8456306,
-    "likes": 7193,
-    "pipeline_tag": "",
-    "lastModified": "2026-11-12T02:15:52.000Z"
+    "id": "llamaindex/OCRia-1",
+    "downloads": 1769,
+    "likes": 194,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-25T00:52:03.000Z"
+  },
+  {
+    "id": "mlx-community/IndexTTS-2-fp16",
+    "downloads": 815,
+    "likes": 75,
+    "pipeline_tag": "text-to-speech",
+    "lastModified": "2026-07-09T15:22:24.000Z"
+  },
+  {
+    "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
+    "downloads": 5050767,
+    "likes": 2000,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-13T10:49:42.000Z"
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Small",
+    "downloads": 121611,
+    "likes": 1604,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-20T14:09:59.000Z"
+  },
+  {
+    "id": "ai-sage/GigaChat4-37B-A4B",
+    "downloads": 1099,
+    "likes": 140,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-11-27T12:49:32.000Z"
+  },
+  {
+    "id": "tencent/Hy4-flash",
+    "downloads": 14790,
+    "likes": 805,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-11-26T07:45:12.000Z"
+  },
+  {
+    "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "downloads": 521975,
+    "likes": 6870,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2025-06-18T23:49:51.000Z"
+  },
+  {
+    "id": "MiniMaxAI/MiniMax-H3",
+    "downloads": 5881643,
+    "likes": 7474,
+    "pipeline_tag": "image-text-to-video",
+    "lastModified": "2026-11-24T04:56:04.000Z"
+  },
+  {
+    "id": "tencent/Hy-MT3-30B-A3B-GGUF",
+    "downloads": 46197,
+    "likes": 1283,
+    "pipeline_tag": "translation",
+    "lastModified": "2026-11-27T09:50:19.000Z"
+  },
+  {
+    "id": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+    "downloads": 0,
+    "likes": 166,
+    "pipeline_tag": "image-to-video",
+    "lastModified": "2026-11-25T17:00:04.000Z"
   }
 ]
