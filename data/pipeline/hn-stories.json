@@ -1,142 +1,142 @@
 [
   {
-    "title": "MI6 chief warns of catastrophic risks of AI",
-    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+    "title": "Kernel Optimization in Pictures",
+    "url": "https://www.cerebellumlabs.ai/blog/kernel-optimization/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-05T14:38:36Z"
+    "createdAt": "2026-12-06T14:41:08Z"
   },
   {
-    "title": "Chamberlain giving itself permanent license to your data: may use it to train AI",
+    "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
+    "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
+    "points": 5,
+    "numComments": 0,
+    "createdAt": "2026-12-06T14:30:42Z"
+  },
+  {
+    "title": "Chamberlain is giving itself a permanent license to data, may use it to train AI",
     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "points": 3,
+    "numComments": 1,
+    "createdAt": "2026-12-06T14:22:33Z"
+  },
+  {
+    "title": "Show HN: Offline Chat Wrapped for ChatGPT/WhatsApp",
+    "url": "https://www.aichatwrapped.com",
     "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-05T14:37:26Z"
+    "numComments": 0,
+    "createdAt": "2026-12-06T14:22:22Z"
   },
   {
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "title": "I let an AI agent organise my life and it became weirdly protective of me",
+    "url": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
     "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-05T14:23:49Z"
-  },
-  {
-    "title": "Ibiden plans four new chip substrate factories by 2030, $12.5B",
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-05T14:22:21Z"
-  },
-  {
-    "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
-    "url": "",
-    "points": 6,
-    "numComments": 1,
-    "createdAt": "2026-12-05T14:21:32Z"
-  },
-  {
-    "title": "The Great Anthropic Freakout Fakeout",
-    "url": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
-    "points": 4,
-    "numComments": 1,
-    "createdAt": "2026-12-05T14:14:20Z"
-  },
-  {
-    "title": "PocketRL",
-    "url": "https://dualverse-ai.github.io/pocketrl/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-05T14:10:44Z"
-  },
-  {
-    "title": "Orbital AI compute is a chip-temperature problem: radiator mass per megawatt",
-    "url": "https://theorbiteconomy.com/research/orbital-ai-heat",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-05T14:08:40Z"
-  },
-  {
-    "title": "Guys, You Have to Use A.I. Detectors Like Pangram",
-    "url": "https://slate.com/technology/2026/12/ai-detector-pangram-racism.html",
-    "points": 4,
     "numComments": 2,
-    "createdAt": "2026-12-05T14:07:28Z"
+    "createdAt": "2026-12-06T14:12:39Z"
   },
   {
-    "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
-    "url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+    "title": "What Was Coding",
+    "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
     "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-05T13:48:22Z"
+    "numComments": 0,
+    "createdAt": "2026-12-06T14:04:15Z"
   },
   {
-    "title": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
-    "url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
+    "title": "Show HN: Refloow Air Quality – local-first desktop air monitor and sensor hub",
+    "url": "https://github.com/Refloow/Refloow-Air-Quality",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-05T13:44:15Z"
+    "createdAt": "2026-12-06T14:00:51Z"
   },
   {
-    "title": "Winc is a desktop editor built with Rust and its own rendering engine",
-    "url": "https://github.com/DEEIX-AI/Winc",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-05T13:29:40Z"
-  },
-  {
-    "title": "When did we decide coding agents could have our whole computers?",
-    "url": "https://sgnt.ai/p/agents-whole-computer/",
+    "title": "Ask HN: What apps are not preinstalled with standard Linux distros, but should?",
+    "url": "",
     "points": 2,
     "numComments": 1,
-    "createdAt": "2026-12-05T13:09:06Z"
+    "createdAt": "2026-12-06T13:52:19Z"
   },
   {
-    "title": "AI startups raise faster mostly because they're younger",
-    "url": "https://datahyena.com/research/venture-now-runs-on-two-clocks/",
+    "title": "AI Is Transforming Sex Dolls into Romantic Companions",
+    "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-06T13:51:07Z"
+  },
+  {
+    "title": "Show HN: Maurice – open-source AI assistant that works from your own notes",
+    "url": "https://www.chezmaurice.eu/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-06T13:41:46Z"
+  },
+  {
+    "title": "Show HN: I built my wife a way to deploy Claude Code sites her clients can edit",
+    "url": "https://heyweb.ai/",
+    "points": 1,
+    "numComments": 2,
+    "createdAt": "2026-12-06T13:40:00Z"
+  },
+  {
+    "title": "\"What Should I Do?\" Guidelines for Responsibly Integrating AI in SWE Engineering",
+    "url": "https://arxiv.org/abs/2611.28996",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-05T13:07:11Z"
+    "createdAt": "2026-12-06T13:35:50Z"
   },
   {
-    "title": "Show HN: LookPose AI – Visual pose studio and Chrome side-panel virtual try-on",
-    "url": "https://lookposeai.com/",
-    "points": 1,
+    "title": "The AI Initiative for Fundamental Science",
+    "url": "https://aifscience.org/",
+    "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-05T13:03:23Z"
+    "createdAt": "2026-12-06T13:22:36Z"
   },
   {
-    "title": "AI Has Resurrected the Wrong Writers",
-    "url": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660/",
+    "title": "UK business secretary rejects calls for new law to regulate AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
     "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-05T12:39:04Z"
+    "createdAt": "2026-12-06T13:20:03Z"
   },
   {
-    "title": "Sans AI – The machine-resistant font",
-    "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+    "title": "Omnigent: Combine multiple models, harnesses, and techniques",
+    "url": "https://omnigent.ai",
     "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-05T12:33:28Z"
+    "numComments": 1,
+    "createdAt": "2026-12-06T13:18:07Z"
   },
   {
-    "title": "Rewrite Internet",
-    "url": "https://twitter.com/reefy_ai/status/2129188353631543647",
+    "title": "Researchers try and pin down how fickle AI is with its changing answers",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-05T12:27:53Z"
+    "createdAt": "2026-12-06T13:12:48Z"
   },
   {
-    "title": "The Real Way A.I. Is Going to Ruin Our Lives",
-    "url": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
-    "points": 4,
-    "numComments": 3,
-    "createdAt": "2026-12-05T11:49:19Z"
+    "title": "Ask HN: When did YouTube's local AI community become AI-generated?",
+    "url": "",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-06T13:06:53Z"
   },
   {
-    "title": "Fluorinated Semiconductor Tackles Air Instability in Organic Electronics",
-    "url": "https://www.tus.ac.jp/en/mediarelations/archive/20261130_6732.html",
+    "title": "Raw Event Logs vs. Engineered Agent Memory: What the Bitter Lesson Essay Shows",
+    "url": "https://www.maximem.ai/blog/raw-event-log-vs-agent-memory",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-05T11:44:36Z"
+    "createdAt": "2026-12-06T13:06:23Z"
+  },
+  {
+    "title": "Show HN: DraftChess Chess Variants",
+    "url": "https://www.draftchess.net/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-06T13:04:57Z"
+  },
+  {
+    "title": "Finish Engineering–The Half AI Doesn't Make Cheap",
+    "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-06T12:55:28Z"
   }
 ]
