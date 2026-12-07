@@ -1,142 +1,142 @@
 [
   {
-    "title": "Kernel Optimization in Pictures",
-    "url": "https://www.cerebellumlabs.ai/blog/kernel-optimization/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-06T14:41:08Z"
-  },
-  {
-    "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
-    "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
-    "points": 5,
-    "numComments": 0,
-    "createdAt": "2026-12-06T14:30:42Z"
-  },
-  {
-    "title": "Chamberlain is giving itself a permanent license to data, may use it to train AI",
-    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "points": 3,
-    "numComments": 1,
-    "createdAt": "2026-12-06T14:22:33Z"
-  },
-  {
-    "title": "Show HN: Offline Chat Wrapped for ChatGPT/WhatsApp",
-    "url": "https://www.aichatwrapped.com",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-06T14:22:22Z"
-  },
-  {
-    "title": "I let an AI agent organise my life and it became weirdly protective of me",
-    "url": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
-    "points": 2,
-    "numComments": 2,
-    "createdAt": "2026-12-06T14:12:39Z"
-  },
-  {
-    "title": "What Was Coding",
-    "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+    "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+    "url": "https://theoma.ai",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-06T14:04:15Z"
+    "createdAt": "2026-12-07T18:15:39Z"
   },
   {
-    "title": "Show HN: Refloow Air Quality – local-first desktop air monitor and sensor hub",
-    "url": "https://github.com/Refloow/Refloow-Air-Quality",
+    "title": "Sans AI, decoded: RMIT's anti-AI font reads back without AI",
+    "url": "https://mansgreback.com/journal/sans-ai-font-decoded",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-07T18:02:30Z"
+  },
+  {
+    "title": "Can AI make discoveries in machine learning?",
+    "url": "https://fantastic-ml.com/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-07T18:01:58Z"
+  },
+  {
+    "title": "Show HN: FirstThree – Turn an app idea into the first 3 prompts for AI builders",
+    "url": "https://firstthree.app/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-06T14:00:51Z"
+    "createdAt": "2026-12-07T17:58:16Z"
   },
   {
-    "title": "Ask HN: What apps are not preinstalled with standard Linux distros, but should?",
+    "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
+    "url": "https://arxiv.org/abs/2611.02779",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:53:22Z"
+  },
+  {
+    "title": "Preventing harm from AI bots on the web",
+    "url": "https://crimede-coder.com/blogposts/2026/PreventingAIBotHarm",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-07T17:50:55Z"
+  },
+  {
+    "title": "Show HN: RailSpec – Executable intent.yaml specs and guardrails for AI agents",
+    "url": "https://github.com/loopgain-ai/railspec",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:49:27Z"
+  },
+  {
+    "title": "Over €15M in U.S. computer chips stolen in Amsterdam's Schiphol Airport",
+    "url": "https://nltimes.nl/2026/12/07/eur15-million-us-computer-chips-stolen-schiphol-airport-truck-heist-report",
+    "points": 6,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:40:04Z"
+  },
+  {
+    "title": "Ask HN: Is Learning a Waste of Time?",
     "url": "",
+    "points": 35,
+    "numComments": 35,
+    "createdAt": "2026-12-07T17:37:36Z"
+  },
+  {
+    "title": "A16Z 'private AI' inference provider VALAR sends data to China",
+    "url": "https://infertrail.com/blog/where-valar-sends-your-prompts/",
+    "points": 4,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:36:16Z"
+  },
+  {
+    "title": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
+    "url": "https://memorooms.app",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:31:20Z"
+  },
+  {
+    "title": "You Bought the AI. Then You Scared Everyone Off It",
+    "url": "https://www.jeremyutley.com/blog/you-bought-the-ai-then-you-scared-everyone-off-it",
     "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:30:47Z"
+  },
+  {
+    "title": "Socialism AI by the World Socialist Web Site",
+    "url": "https://ai.wsws.org/en",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:30:03Z"
+  },
+  {
+    "title": "Muse: Your Personal AI Agent, Now in the EU",
+    "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-07T17:23:10Z"
+  },
+  {
+    "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+    "points": 4,
     "numComments": 1,
-    "createdAt": "2026-12-06T13:52:19Z"
+    "createdAt": "2026-12-07T17:21:52Z"
   },
   {
-    "title": "AI Is Transforming Sex Dolls into Romantic Companions",
-    "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+    "title": "Jamie Dimon Says It's Like \"Buying a Fire Extinguisher from the Arsonists\"",
+    "url": "https://247wallst.com/investing/2026/12/07/jamie-dimon-says-its-like-buying-a-fire-extinguisher-from-the-arsonists-as-ai-could-force-banks-into-a-25-billion-encryption-rush/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-06T13:51:07Z"
+    "createdAt": "2026-12-07T17:16:56Z"
   },
   {
-    "title": "Show HN: Maurice – open-source AI assistant that works from your own notes",
-    "url": "https://www.chezmaurice.eu/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-06T13:41:46Z"
-  },
-  {
-    "title": "Show HN: I built my wife a way to deploy Claude Code sites her clients can edit",
-    "url": "https://heyweb.ai/",
-    "points": 1,
-    "numComments": 2,
-    "createdAt": "2026-12-06T13:40:00Z"
-  },
-  {
-    "title": "\"What Should I Do?\" Guidelines for Responsibly Integrating AI in SWE Engineering",
-    "url": "https://arxiv.org/abs/2611.28996",
+    "title": "City of Animals, one month later",
+    "url": "https://www.reddit.com/r/aigamedev/comments/1yf6xfg/city_of_animals_one_month_later/",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-06T13:35:50Z"
+    "createdAt": "2026-12-07T17:15:41Z"
   },
   {
-    "title": "The AI Initiative for Fundamental Science",
-    "url": "https://aifscience.org/",
-    "points": 2,
+    "title": "GitHub Copilot Fusion",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-06T13:22:36Z"
+    "createdAt": "2026-12-07T17:11:11Z"
   },
   {
-    "title": "UK business secretary rejects calls for new law to regulate AI",
-    "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+    "title": "Before AI Can Design Boards, It Needs a Spellcheck",
+    "url": "https://www.allaboutcircuits.com/industry-articles/before-ai-can-design-boards-it-needs-a-spellcheck/",
     "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-06T13:20:03Z"
+    "numComments": 2,
+    "createdAt": "2026-12-07T17:09:57Z"
   },
   {
-    "title": "Omnigent: Combine multiple models, harnesses, and techniques",
-    "url": "https://omnigent.ai",
-    "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-06T13:18:07Z"
-  },
-  {
-    "title": "Researchers try and pin down how fickle AI is with its changing answers",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+    "title": "Show HN: RudderWP – AI agents in wp-admin with Remote MCP and write approvals",
+    "url": "https://rudderwp.com/",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-06T13:12:48Z"
-  },
-  {
-    "title": "Ask HN: When did YouTube's local AI community become AI-generated?",
-    "url": "",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-06T13:06:53Z"
-  },
-  {
-    "title": "Raw Event Logs vs. Engineered Agent Memory: What the Bitter Lesson Essay Shows",
-    "url": "https://www.maximem.ai/blog/raw-event-log-vs-agent-memory",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-06T13:06:23Z"
-  },
-  {
-    "title": "Show HN: DraftChess Chess Variants",
-    "url": "https://www.draftchess.net/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-06T13:04:57Z"
-  },
-  {
-    "title": "Finish Engineering–The Half AI Doesn't Make Cheap",
-    "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-06T12:55:28Z"
+    "createdAt": "2026-12-07T17:07:50Z"
   }
 ]
