@@ -1,352 +1,352 @@
 [
   {
     "id": "Qwen/Qwen4-35B-A3B",
-    "downloads": 244580,
-    "likes": 8522,
+    "downloads": 269386,
+    "likes": 8856,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-08T06:25:25.000Z"
   },
   {
-    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-    "downloads": 24144575,
-    "likes": 3431,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-09T11:43:14.000Z"
-  },
-  {
     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "downloads": 2793716,
-    "likes": 1725,
+    "downloads": 3618347,
+    "likes": 1914,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-08T09:39:40.000Z"
   },
   {
+    "id": "unsloth/Qwen4-35B-A3B-GGUF",
+    "downloads": 26277564,
+    "likes": 3562,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-09T11:43:14.000Z"
+  },
+  {
     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "downloads": 7178563,
-    "likes": 2991,
+    "downloads": 8804525,
+    "likes": 3226,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-11T22:44:49.000Z"
   },
   {
     "id": "ideogram-ai/Ideogram-4.6-dev",
-    "downloads": 3749,
-    "likes": 808,
+    "downloads": 5285,
+    "likes": 897,
     "pipeline_tag": "image-to-image",
     "lastModified": "2026-12-09T18:25:56.000Z"
   },
   {
-    "id": "baidu/Unlimited-SVG",
-    "downloads": 36815,
-    "likes": 3157,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-01T10:09:52.000Z"
-  },
-  {
     "id": "CohereLabs/cohere-transcribe-2.0",
-    "downloads": 18559,
-    "likes": 851,
+    "downloads": 23495,
+    "likes": 904,
     "pipeline_tag": "automatic-speech-recognition",
     "lastModified": "2026-12-11T13:35:52.000Z"
   },
   {
+    "id": "baidu/Unlimited-SVG",
+    "downloads": 38963,
+    "likes": 3189,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-01T10:09:52.000Z"
+  },
+  {
     "id": "Nanbeige/Nanbeige4.3-3B",
-    "downloads": 5992,
-    "likes": 954,
+    "downloads": 8899,
+    "likes": 1190,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-12-11T05:36:43.000Z"
   },
   {
-    "id": "Amazon-FMR/Ergo",
-    "downloads": 43114,
-    "likes": 3039,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-04T03:30:35.000Z"
-  },
-  {
-    "id": "strata-engine/Qwen4-35B-A3B-Strata",
-    "downloads": 1458348,
-    "likes": 900,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-10T09:05:17.000Z"
-  },
-  {
     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "downloads": 116145,
-    "likes": 589,
+    "downloads": 226219,
+    "likes": 712,
     "pipeline_tag": "image-to-image",
     "lastModified": "2026-12-09T18:20:53.000Z"
   },
   {
+    "id": "ACE-Music/ACE-Music-V1-Flash",
+    "downloads": 1251,
+    "likes": 406,
+    "pipeline_tag": "text-to-audio",
+    "lastModified": "2026-12-12T09:15:05.000Z"
+  },
+  {
+    "id": "Amazon-FMR/Ergo",
+    "downloads": 48112,
+    "likes": 3077,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-04T03:30:35.000Z"
+  },
+  {
     "id": "GensPI/Vidu-S3",
     "downloads": 0,
-    "likes": 583,
+    "likes": 605,
     "pipeline_tag": "image-to-video",
     "lastModified": "2026-12-10T12:51:39.000Z"
   },
   {
+    "id": "strata-engine/Qwen4-35B-A3B-Strata",
+    "downloads": 1617272,
+    "likes": 924,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-10T09:05:17.000Z"
+  },
+  {
     "id": "Lightricks/LTX-2.5",
-    "downloads": 3148309,
-    "likes": 15226,
+    "downloads": 3191351,
+    "likes": 15337,
     "pipeline_tag": "image-to-video",
     "lastModified": "2026-11-26T10:57:37.000Z"
   },
   {
-    "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-    "downloads": 349429,
-    "likes": 1480,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-09T05:04:08.000Z"
+    "id": "ukisai/Swift-Qwen4-35B-A3B",
+    "downloads": 829,
+    "likes": 286,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-11T19:23:10.000Z"
   },
   {
     "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-    "downloads": 4166320,
-    "likes": 873,
+    "downloads": 4930537,
+    "likes": 977,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-11T14:42:11.000Z"
   },
   {
-    "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
-    "downloads": 0,
-    "likes": 519,
-    "pipeline_tag": "",
-    "lastModified": "2026-12-07T22:54:33.000Z"
-  },
-  {
-    "id": "jesdga/Qwen4-35B-A3B-Basalt",
-    "downloads": 3333707,
-    "likes": 652,
-    "pipeline_tag": "",
-    "lastModified": "2026-12-09T03:27:27.000Z"
-  },
-  {
     "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-    "downloads": 453036,
-    "likes": 399,
+    "downloads": 681873,
+    "likes": 430,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-11T09:16:09.000Z"
   },
   {
-    "id": "thinkingmachines/Inkling-2-Mini",
-    "downloads": 432732,
-    "likes": 4250,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-11T22:01:41.000Z"
-  },
-  {
-    "id": "openbmb/MiniCPM5-15B-A2.5B",
-    "downloads": 35308,
-    "likes": 1260,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-03T14:02:41.000Z"
-  },
-  {
-    "id": "black-forest-labs/flung-8b",
-    "downloads": 4878,
-    "likes": 569,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-04T10:24:28.000Z"
-  },
-  {
-    "id": "CohereLabs/cohere-transcribe-2.0-nano",
-    "downloads": 14929,
-    "likes": 451,
-    "pipeline_tag": "automatic-speech-recognition",
-    "lastModified": "2026-12-11T13:35:53.000Z"
-  },
-  {
-    "id": "Qwen/Qwen4-35B-A3B-FP8",
-    "downloads": 173175,
-    "likes": 964,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-08T06:26:25.000Z"
-  },
-  {
     "id": "google/magenta-realtime-3",
-    "downloads": 10158,
-    "likes": 356,
+    "downloads": 12992,
+    "likes": 395,
     "pipeline_tag": "audio-to-audio",
     "lastModified": "2026-12-07T17:06:51.000Z"
   },
   {
-    "id": "google/medgemma-2-26B-A4B-it",
-    "downloads": 10807,
-    "likes": 854,
+    "id": "CohereLabs/cohere-transcribe-2.0-nano",
+    "downloads": 18006,
+    "likes": 479,
+    "pipeline_tag": "automatic-speech-recognition",
+    "lastModified": "2026-12-11T13:35:53.000Z"
+  },
+  {
+    "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "downloads": 410785,
+    "likes": 1550,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-09T05:04:08.000Z"
+  },
+  {
+    "id": "jesdga/Qwen4-35B-A3B-Basalt",
+    "downloads": 3620596,
+    "likes": 699,
+    "pipeline_tag": "",
+    "lastModified": "2026-12-12T02:32:35.000Z"
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Mini",
+    "downloads": 451582,
+    "likes": 4304,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-03T17:49:43.000Z"
+    "lastModified": "2026-12-11T22:01:41.000Z"
   },
   {
     "id": "Cactus-Compute/mirage",
-    "downloads": 138258,
-    "likes": 846,
+    "downloads": 142651,
+    "likes": 871,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-11-06T18:51:27.000Z"
   },
   {
-    "id": "LumineResearch/Lumine2",
-    "downloads": 9268,
-    "likes": 849,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-02T05:56:03.000Z"
-  },
-  {
-    "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-    "downloads": 26682,
-    "likes": 457,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-08T04:04:18.000Z"
-  },
-  {
-    "id": "google/medgemma-2-E4B-it",
-    "downloads": 11419,
-    "likes": 737,
-    "pipeline_tag": "any-to-any",
-    "lastModified": "2026-12-03T17:29:36.000Z"
+    "id": "openbmb/MiniCPM5-15B-A2.5B",
+    "downloads": 42273,
+    "likes": 1288,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-03T14:02:41.000Z"
   },
   {
     "id": "facebook/universal-brain-base",
-    "downloads": 19657,
-    "likes": 285,
+    "downloads": 27627,
+    "likes": 329,
     "pipeline_tag": "",
     "lastModified": "2026-12-09T10:02:59.000Z"
   },
   {
-    "id": "facebook/sam3",
-    "downloads": 1276297,
-    "likes": 8452,
-    "pipeline_tag": "mask-generation",
-    "lastModified": "2025-11-20T22:05:08.000Z"
+    "id": "thinkingmachines/Inkling-2-Mini-Base",
+    "downloads": 828,
+    "likes": 207,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-11T18:16:53.000Z"
   },
   {
-    "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-    "downloads": 339748,
-    "likes": 755,
+    "id": "LumineResearch/Lumine2",
+    "downloads": 11206,
+    "likes": 882,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-05T05:55:59.000Z"
+    "lastModified": "2026-12-02T05:56:03.000Z"
   },
   {
     "id": "weightspacelabs/theta-3B",
-    "downloads": 1159,
-    "likes": 349,
+    "downloads": 2468,
+    "likes": 382,
     "pipeline_tag": "other",
     "lastModified": "2026-12-09T11:49:20.000Z"
   },
   {
-    "id": "black-forest-labs/flux-3-image-klein-comfy",
-    "downloads": 880190,
-    "likes": 4740,
-    "pipeline_tag": "image-to-image",
-    "lastModified": "2026-11-19T14:15:46.000Z"
+    "id": "Qwen/Qwen4-35B-A3B-FP8",
+    "downloads": 186128,
+    "likes": 990,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-08T06:26:25.000Z"
   },
   {
     "id": "SteelmanLabs/Dexter-1-0.8B",
-    "downloads": 0,
-    "likes": 171,
+    "downloads": 624,
+    "likes": 203,
     "pipeline_tag": "robotics",
     "lastModified": "2026-12-11T17:20:31.000Z"
   },
   {
-    "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
-    "downloads": 592969,
-    "likes": 569,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-11T14:42:21.000Z"
-  },
-  {
-    "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
-    "downloads": 12120,
-    "likes": 785,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-04T16:58:37.000Z"
-  },
-  {
-    "id": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-    "downloads": 39081,
-    "likes": 212,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-05T15:13:57.000Z"
+    "id": "facebook/sam3",
+    "downloads": 1206108,
+    "likes": 8495,
+    "pipeline_tag": "mask-generation",
+    "lastModified": "2025-11-20T22:05:08.000Z"
   },
   {
     "id": "facebook/grog3d",
-    "downloads": 0,
-    "likes": 189,
+    "downloads": 475,
+    "likes": 237,
     "pipeline_tag": "image-to-3d",
     "lastModified": "2026-12-11T13:07:20.000Z"
   },
   {
-    "id": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-    "downloads": 1038764,
-    "likes": 490,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-06T00:50:35.000Z"
-  },
-  {
-    "id": "ibm-granite/granite-docling-v2-2b",
-    "downloads": 28774,
-    "likes": 1115,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-04T15:18:36.000Z"
-  },
-  {
-    "id": "facebook/sam-3d-body-dinov3",
-    "downloads": 27506,
-    "likes": 2989,
-    "pipeline_tag": "",
-    "lastModified": "2025-12-10T18:45:19.000Z"
-  },
-  {
-    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-    "downloads": 12824,
-    "likes": 1427,
-    "pipeline_tag": "image-to-image",
-    "lastModified": "2026-12-02T12:21:01.000Z"
-  },
-  {
-    "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
-    "downloads": 59744,
-    "likes": 218,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-09T08:27:21.000Z"
-  },
-  {
-    "id": "google/cellgemma-e4b",
-    "downloads": 22750,
-    "likes": 915,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-01T13:21:17.000Z"
-  },
-  {
-    "id": "SyzygyResearch/Majorana-1",
-    "downloads": 1677,
-    "likes": 319,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-11T01:32:15.000Z"
+    "id": "google/medgemma-2-E4B-it",
+    "downloads": 12582,
+    "likes": 778,
+    "pipeline_tag": "any-to-any",
+    "lastModified": "2026-12-03T17:29:36.000Z"
   },
   {
     "id": "BILGEM-AI/Bilge-9B-base",
-    "downloads": 29,
-    "likes": 218,
+    "downloads": 2076,
+    "likes": 304,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-12-11T07:30:51.000Z"
   },
   {
+    "id": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+    "downloads": 70978,
+    "likes": 258,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-05T15:13:57.000Z"
+  },
+  {
+    "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+    "downloads": 35298,
+    "likes": 487,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-08T04:04:18.000Z"
+  },
+  {
+    "id": "google/medgemma-2-26B-A4B-it",
+    "downloads": 11707,
+    "likes": 890,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-03T17:49:43.000Z"
+  },
+  {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "downloads": 893167,
+    "likes": 4816,
+    "pipeline_tag": "image-to-image",
+    "lastModified": "2026-11-19T14:15:46.000Z"
+  },
+  {
+    "id": "black-forest-labs/flung-8b",
+    "downloads": 5898,
+    "likes": 592,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-04T10:24:28.000Z"
+  },
+  {
+    "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+    "downloads": 89357,
+    "likes": 257,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-09T08:27:21.000Z"
+  },
+  {
+    "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+    "downloads": 0,
+    "likes": 545,
+    "pipeline_tag": "",
+    "lastModified": "2026-12-07T22:54:33.000Z"
+  },
+  {
     "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-    "downloads": 577119,
-    "likes": 403,
+    "downloads": 835820,
+    "likes": 430,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-11T13:23:24.000Z"
   },
   {
-    "id": "Blackfrost-AI/Cyber-Frost-35B",
-    "downloads": 2184,
-    "likes": 415,
+    "id": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+    "downloads": 1218014,
+    "likes": 523,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-07T17:09:48.000Z"
+    "lastModified": "2026-12-06T00:50:35.000Z"
+  },
+  {
+    "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+    "downloads": 384534,
+    "likes": 784,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-05T05:55:59.000Z"
+  },
+  {
+    "id": "SyzygyResearch/Majorana-1",
+    "downloads": 2364,
+    "likes": 334,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-12T19:36:51.000Z"
+  },
+  {
+    "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+    "downloads": 339768,
+    "likes": 260,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-12T18:32:46.000Z"
   },
   {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "downloads": 519541,
-    "likes": 5778,
+    "downloads": 518594,
+    "likes": 5843,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-11-10T02:22:56.000Z"
+  },
+  {
+    "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+    "downloads": 14088,
+    "likes": 803,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-04T16:58:37.000Z"
+  },
+  {
+    "id": "facebook/sam-3d-body-dinov3",
+    "downloads": 27185,
+    "likes": 3031,
+    "pipeline_tag": "",
+    "lastModified": "2025-12-10T18:45:19.000Z"
+  },
+  {
+    "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+    "downloads": 485367,
+    "likes": 389,
+    "pipeline_tag": "",
+    "lastModified": "2026-11-18T19:18:33.000Z"
   }
 ]
