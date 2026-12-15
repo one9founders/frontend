@@ -1,142 +1,142 @@
 [
   {
-    "title": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
-    "url": "https://mlq.ai/news/f1-opens-aero-simulation-to-gpus-in-2028-under-a-125-kw-hardware-cap/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-13T20:38:55Z"
-  },
-  {
-    "title": "Alan's conservative countdown to AGI reaches 100%",
-    "url": "https://lifearchitect.ai/agi/",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-13T20:30:07Z"
-  },
-  {
-    "title": "Running local models to triage Kubernetes incidents on air-gapped clusters",
-    "url": "https://opsllama.ai/news/running-opsllama-with-no-internet-access/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-13T20:26:15Z"
-  },
-  {
-    "title": "Show HN: ShipSite – agentic, headless web hosting",
-    "url": "https://shipsite.sh/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-13T20:16:18Z"
-  },
-  {
-    "title": "'Almost all important scientific discoveries to involve AI':Anthropic co-founder",
-    "url": "https://www.nature.com/articles/d41586-026-04061-4",
+    "title": "A high schooler built a live showcase for AI-coded apps and games",
+    "url": "https://vcac-app.vercel.app/submit",
     "points": 4,
-    "numComments": 1,
-    "createdAt": "2026-12-13T20:08:13Z"
+    "numComments": 0,
+    "createdAt": "2026-12-15T00:16:57Z"
   },
   {
-    "title": "I built 2 AI symbients. They call me their 'flesh ambassador.'",
-    "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+    "title": "Rndroid is a Rust reimplementation of Android 14 built with AI vibe coding",
+    "url": "https://github.com/wffy83/Rndroid",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-15T00:05:55Z"
+  },
+  {
+    "title": "Update on Student Access to Google Search and Built-In AI Features",
+    "url": "https://www.cps.edu/media/community-updates/2026/december/ai-features/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-15T00:03:15Z"
+  },
+  {
+    "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+    "url": "https://www.recall.ai/blog/ax-app-access",
+    "points": 5,
+    "numComments": 0,
+    "createdAt": "2026-12-15T00:00:08Z"
+  },
+  {
+    "title": "Show HN: AI Keyboard for Android",
+    "url": "https://www.aikeyboard.in/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-14T23:45:25Z"
+  },
+  {
+    "title": "Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5",
+    "url": "https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-13T19:45:17Z"
+    "createdAt": "2026-12-14T23:30:46Z"
   },
   {
-    "title": "Claude users' biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "points": 3,
-    "numComments": 1,
-    "createdAt": "2026-12-13T19:34:30Z"
-  },
-  {
-    "title": "Design Docs Are All You Need: An AI-Native Machine-Learning Performance Tool",
-    "url": "https://arxiv.org/abs/2609.05364",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-13T19:32:22Z"
-  },
-  {
-    "title": "Battleship Island: What Hashima Tells Us About the AI Credit Boom",
-    "url": "https://ehwazwaves.substack.com/p/battleship-island-what-hashima-tells",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-13T19:32:19Z"
-  },
-  {
-    "title": "Coding benchmark: one-shot remakes of Pac-Man and Asteroids in 3D",
-    "url": "https://gameslop.live/best-ai-model-for-games/",
-    "points": 2,
-    "numComments": 2,
-    "createdAt": "2026-12-13T19:26:16Z"
-  },
-  {
-    "title": "Show HN: Mythra – AI Production Studio",
-    "url": "https://github.com/Subsidy2032/Mythra",
-    "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-13T19:08:33Z"
-  },
-  {
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "points": 143,
-    "numComments": 124,
-    "createdAt": "2026-12-13T19:06:06Z"
-  },
-  {
-    "title": "Show HN: AI-Orchestrator",
-    "url": "https://github.com/cilesizemre/ai-orchestrator",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-13T19:01:54Z"
-  },
-  {
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "url": "https://www.air.security/blog-posts/ai-hulud",
-    "points": 61,
-    "numComments": 29,
-    "createdAt": "2026-12-13T18:47:49Z"
-  },
-  {
-    "title": "New York Is Using AI to Clean Up 'Policy Sludge'",
-    "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+    "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
     "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-13T18:45:56Z"
+    "createdAt": "2026-12-14T23:22:39Z"
   },
   {
-    "title": "What is your solution for finding the \"useful\" posts and comments?",
-    "url": "",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-13T18:41:53Z"
-  },
-  {
-    "title": "The AI Avalanche Continues to Sweep over Math",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-13T18:28:44Z"
-  },
-  {
-    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "title": "White House aides reportedly helped Trump reassure Nvidia about Huang",
+    "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
     "points": 6,
-    "numComments": 5,
-    "createdAt": "2026-12-13T18:24:28Z"
+    "numComments": 0,
+    "createdAt": "2026-12-14T23:12:54Z"
   },
   {
-    "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-    "url": "",
-    "points": 20,
-    "numComments": 2,
-    "createdAt": "2026-12-13T18:11:13Z"
-  },
-  {
-    "title": "Show HN: Autonomous AI Artist with GPT Astra 6.3",
-    "url": "https://suave-art.com/live",
+    "title": "The 23-Year-Olds Worried About Becoming Obsolete",
+    "url": "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-13T18:04:16Z"
+    "createdAt": "2026-12-14T23:03:33Z"
+  },
+  {
+    "title": "Jev-Enomics: Accuracy, Confidence, Cost",
+    "url": "https://witheveryday.ai/field-notes/jev-enomics",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-14T23:03:28Z"
+  },
+  {
+    "title": "Put different AI models in a Mayday cockpit",
+    "url": "https://mayday-bench.ai/",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-14T23:02:33Z"
+  },
+  {
+    "title": "\"The Big World Hypothesis and Its Ramifications for AI\" by Javed and Sutton (2024)",
+    "url": "https://openreview.net/pdf?id=Sv7DazuCn8",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:53:07Z"
+  },
+  {
+    "title": "Isolating, observing and controlling AI agents",
+    "url": "https://netflixtechblog.medium.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:33:39Z"
+  },
+  {
+    "title": "AI Agents Guide Robot to Paint with More Dynamic Brushstrokes",
+    "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:30:53Z"
+  },
+  {
+    "title": "Fall, my A.I. agent did something I never did: graduate from college",
+    "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:29:40Z"
+  },
+  {
+    "title": "Search Results Are Getting Sloptimized",
+    "url": "https://www.theatlantic.com/technology/2026/06/google-search-ai-optimization/687495/",
+    "points": 3,
+    "numComments": 2,
+    "createdAt": "2026-12-14T22:28:14Z"
+  },
+  {
+    "title": "Tokenizer Comparison: Claude vs. GPT vs. Gemini on the Same Code",
+    "url": "https://www.heybeckon.ai/blog/claude-gpt-gemini-tokenizer-comparison-code/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:27:55Z"
+  },
+  {
+    "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+    "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:23:07Z"
+  },
+  {
+    "title": "Complete brain-inspired chip with AI agents",
+    "url": "https://nglobenews.com/en/article/netherlands-tue-ai-agents-neuromorphic-chip-design-2026-12-10/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:09:28Z"
+  },
+  {
+    "title": "HumanLean: Faithful Lean Formalization for Human Proof Review",
+    "url": "https://humanlean.ai/",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-14T22:07:12Z"
   }
 ]
