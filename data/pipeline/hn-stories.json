@@ -1,142 +1,142 @@
 [
   {
-    "title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-16T01:25:01Z"
-  },
-  {
-    "title": "Open Source GPT Skydive",
-    "url": "https://github.com/castor639/airglide",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-16T01:15:52Z"
-  },
-  {
-    "title": "AI-assisted attacker stole vCenter's SSO signing key in 69 seconds",
-    "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-16T01:12:41Z"
-  },
-  {
-    "title": "A Word on Generative AI",
-    "url": "https://lowendmac.com/2026/a-word-on-generative-ai/",
-    "points": 8,
-    "numComments": 1,
-    "createdAt": "2026-12-16T01:04:42Z"
-  },
-  {
-    "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-    "points": 16,
-    "numComments": 7,
-    "createdAt": "2026-12-16T01:02:34Z"
-  },
-  {
-    "title": "Quantifying AI data center nitrogen oxide (NOx) emissions from space",
-    "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-16T00:55:26Z"
-  },
-  {
-    "title": "Years ago, one paid link to our homepage made Google rank a different page",
-    "url": "https://greeneggs.ai/seo/confessions-from-the-dark-side/",
-    "points": 2,
-    "numComments": 2,
-    "createdAt": "2026-12-16T00:52:35Z"
-  },
-  {
-    "title": "A.I. Discovers Possible Errors or Fraud in Science Papers",
-    "url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
-    "points": 3,
-    "numComments": 1,
-    "createdAt": "2026-12-16T00:52:21Z"
-  },
-  {
-    "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
-    "url": "https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-16T00:51:06Z"
-  },
-  {
-    "title": "MIT study tracks satellite-detected pollution from SpaceX's Memphis AI center",
-    "url": "https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1",
+    "title": "Sleuths sicced AI on a million papers, a Nobel laureate's work is in question",
+    "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
     "points": 1,
     "numComments": 1,
-    "createdAt": "2026-12-16T00:45:38Z"
+    "createdAt": "2026-12-16T16:31:33Z"
   },
   {
-    "title": "I gave Claude Code, Codex and Hermes one shared memory with Hindsight",
-    "url": "https://kextcache.com/hindsight-ai-memory-setup-guide/",
+    "title": "Subtraction and Context Entropy in Agent Loops",
+    "url": "https://www.digetiers.com/en/insights/blog/helpful-forgetting-ai-agents-context",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-16T00:18:12Z"
+    "createdAt": "2026-12-16T16:28:39Z"
   },
   {
-    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-    "url": "https://www.namtao.com/it-s-not-wasted-data/",
+    "title": "Decisions API v1: Judgments and Extractions in one request",
+    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-16T00:04:55Z"
+    "createdAt": "2026-12-16T16:27:47Z"
   },
   {
-    "title": "AI Hacking Agents Got Distracted by Games and Built Bots to Play Them",
-    "url": "https://agentic.tracebit.com/agents-play-games/",
+    "title": "Nativ, Local AI on your Apple device from the team behind mlx-VLM",
+    "url": "https://runnativ.ai",
     "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-16T00:01:25Z"
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:27:04Z"
   },
   {
-    "title": "From a Swarm to One Voice",
-    "url": "https://fillmore.ai/blog/one-agent",
+    "title": "Show HN: Dssh – Durable SSH sessions with working agent forwarding",
+    "url": "https://github.com/tasn/dssh",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-15T23:49:40Z"
+    "createdAt": "2026-12-16T16:26:47Z"
   },
   {
-    "title": "If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive",
-    "url": "https://itsfoss.com/hugging-face-decentralized-alternatives/",
-    "points": 4,
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "points": 5,
     "numComments": 1,
-    "createdAt": "2026-12-15T23:45:46Z"
+    "createdAt": "2026-12-16T16:24:50Z"
   },
   {
-    "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
-    "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
-    "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-15T23:41:07Z"
-  },
-  {
-    "title": "To boost AI capacity, Pentagon requests $50B for computing power",
-    "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
-    "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-15T23:26:56Z"
-  },
-  {
-    "title": "Why AI Must Remain an Open Science",
-    "url": "https://x.com/drfeifei/status/2132898744165392806",
+    "title": "From nine agents to one: what we gained, lost and overlooked",
+    "url": "https://blog.getwerk.ai/posts/from-nine-agents-to-one",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-15T23:16:31Z"
+    "createdAt": "2026-12-16T16:24:37Z"
   },
   {
-    "title": "Teleon – Red-team your AI agent in CI, fail the build if an attack works",
-    "url": "https://teleon.ai",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-15T23:14:17Z"
-  },
-  {
-    "title": "The Music Industry Is Getting an A.I. Remix",
-    "url": "https://www.newyorker.com/magazine/2026/12/21/the-music-industry-is-getting-an-ai-remix",
+    "title": "Banned Nvidia chips now powering some Chinese defense projects",
+    "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-15T23:07:39Z"
+    "createdAt": "2026-12-16T16:23:31Z"
+  },
+  {
+    "title": "AI Undermines Decades of Research on Effective Problem Solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:23:17Z"
+  },
+  {
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:22:03Z"
+  },
+  {
+    "title": "New York’s Attorney General Opens Investigation Into Nvidia",
+    "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+    "points": 2,
+    "numComments": 1,
+    "createdAt": "2026-12-16T16:21:05Z"
+  },
+  {
+    "title": "Ask HN: Any trick to get AI Bots to pronounce an unusual first name correctly",
+    "url": "",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:20:22Z"
+  },
+  {
+    "title": "How Hackers Are Stealing Your Deepest Secrets",
+    "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:17:46Z"
+  },
+  {
+    "title": "Easily run coding agents inside Apple Container VMs",
+    "url": "https://magicmtn.ai/docs/open-source/guides/modal-apple-container/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:10:02Z"
+  },
+  {
+    "title": "6 workers fired after fatal LaGuardia Airport crash",
+    "url": "https://gothamist.com/news/6-workers-fired-after-deadly-laguardia-airport-crash-feds-say",
+    "points": 2,
+    "numComments": 1,
+    "createdAt": "2026-12-16T16:09:57Z"
+  },
+  {
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "points": 119,
+    "numComments": 48,
+    "createdAt": "2026-12-16T16:03:28Z"
+  },
+  {
+    "title": "DeepSeek v4.1 Flash 1214 Benchmarks Up on Artifical Analysis",
+    "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-16T16:02:43Z"
+  },
+  {
+    "title": "Show HN: Hushfall – I directed AI agents to build a 68-map FPS for the browser",
+    "url": "https://sumosizedginger.github.io/Hushfall/",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-16T16:01:42Z"
+  },
+  {
+    "title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+    "url": "https://relayhttp.com",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:01:11Z"
+  },
+  {
+    "title": "Borrowed browser: AI agents got into at least 9 of 26 targets from a web archive",
+    "url": "https://cygient.com/research/what-ai-agents-got-into-web-archive",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-16T16:00:04Z"
   }
 ]
