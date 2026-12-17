@@ -1,142 +1,142 @@
 [
   {
-    "title": "Sleuths sicced AI on a million papers, a Nobel laureate's work is in question",
-    "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+    "title": "Open models had a moment this year: Here's what you need to know about them",
+    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-17T12:14:37Z"
+  },
+  {
+    "title": "Overtone – Collaborative Programmable Music",
+    "url": "https://overtone.github.io/?googsrc=ai-uk",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-17T12:13:25Z"
+  },
+  {
+    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him",
+    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
     "points": 1,
     "numComments": 1,
-    "createdAt": "2026-12-16T16:31:33Z"
+    "createdAt": "2026-12-17T12:08:20Z"
   },
   {
-    "title": "Subtraction and Context Entropy in Agent Loops",
-    "url": "https://www.digetiers.com/en/insights/blog/helpful-forgetting-ai-agents-context",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:28:39Z"
-  },
-  {
-    "title": "Decisions API v1: Judgments and Extractions in one request",
-    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
+    "title": "AI Questions (Benedict Evans presentation) [pdf]",
+    "url": "https://static1.squarespace.com/static/50363cf324ac8e905e7df861/t/6afe293472e19d05894f58bb/1795041588199/2026+11+AI+Questions.pdf",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-16T16:27:47Z"
+    "createdAt": "2026-12-17T12:08:13Z"
   },
   {
-    "title": "Nativ, Local AI on your Apple device from the team behind mlx-VLM",
-    "url": "https://runnativ.ai",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:27:04Z"
-  },
-  {
-    "title": "Show HN: Dssh – Durable SSH sessions with working agent forwarding",
-    "url": "https://github.com/tasn/dssh",
+    "title": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
+    "url": "https://parfumtracker.app/en",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-16T16:26:47Z"
+    "createdAt": "2026-12-17T11:56:19Z"
   },
   {
-    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "points": 5,
+    "title": "AI Pentest Agents Are Now Running Supply Chain Attacks",
+    "url": "https://safedep.io/blog/artex-in-the-wild",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-17T11:50:20Z"
+  },
+  {
+    "title": "The AI-powered tech that could help us see around corners",
+    "url": "https://www.bbc.com/future/article/20261215-the-ai-with-a-superpower-seeing-around-corners",
+    "points": 1,
     "numComments": 1,
-    "createdAt": "2026-12-16T16:24:50Z"
+    "createdAt": "2026-12-17T11:49:34Z"
   },
   {
-    "title": "From nine agents to one: what we gained, lost and overlooked",
-    "url": "https://blog.getwerk.ai/posts/from-nine-agents-to-one",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:24:37Z"
-  },
-  {
-    "title": "Banned Nvidia chips now powering some Chinese defense projects",
-    "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:23:31Z"
-  },
-  {
-    "title": "AI Undermines Decades of Research on Effective Problem Solving",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:23:17Z"
-  },
-  {
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "url": "https://www.allstate.com/serviceupdate",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:22:03Z"
-  },
-  {
-    "title": "New York’s Attorney General Opens Investigation Into Nvidia",
-    "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-    "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-16T16:21:05Z"
-  },
-  {
-    "title": "Ask HN: Any trick to get AI Bots to pronounce an unusual first name correctly",
+    "title": "Do you notice any change in the quality of software around you?",
     "url": "",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:20:22Z"
+    "points": 5,
+    "numComments": 3,
+    "createdAt": "2026-12-17T11:44:23Z"
   },
   {
-    "title": "How Hackers Are Stealing Your Deepest Secrets",
-    "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-    "points": 1,
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-16T16:17:46Z"
+    "createdAt": "2026-12-17T11:32:09Z"
   },
   {
-    "title": "Easily run coding agents inside Apple Container VMs",
-    "url": "https://magicmtn.ai/docs/open-source/guides/modal-apple-container/",
+    "title": "Show HN: New Day – open-source ERP built for AI agents, deterministic ledger",
+    "url": "https://github.com/integrated-ee/newday-erp",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-16T16:10:02Z"
+    "createdAt": "2026-12-17T11:30:25Z"
   },
   {
-    "title": "6 workers fired after fatal LaGuardia Airport crash",
-    "url": "https://gothamist.com/news/6-workers-fired-after-deadly-laguardia-airport-crash-feds-say",
+    "title": "Show HN: MyShell – Desktop shell workspace with smart context and AI power",
+    "url": "https://myshell.app/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-17T11:29:45Z"
+  },
+  {
+    "title": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
+    "url": "https://atacama.sh/app",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-17T11:22:02Z"
+  },
+  {
+    "title": "Workers with Bodycams Are Training AI to Do Their Jobs",
+    "url": "https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-17T11:07:00Z"
+  },
+  {
+    "title": "Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI",
+    "url": "https://github.com/inoion/Stream-Next-Fest",
+    "points": 3,
+    "numComments": 1,
+    "createdAt": "2026-12-17T10:51:28Z"
+  },
+  {
+    "title": "Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-17T10:42:03Z"
+  },
+  {
+    "title": "I got tired of \"free\" AI sites asking for money, so I made my own true list",
+    "url": "https://freeainexus.com",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-17T10:36:32Z"
+  },
+  {
+    "title": "Google to pay $1B and allow US schools to turn off AI mode as part of FTC deal",
+    "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+    "points": 4,
+    "numComments": 0,
+    "createdAt": "2026-12-17T10:17:38Z"
+  },
+  {
+    "title": "GPT-6.3 Astra reconstructed shredded documents from a pile of paper fragments",
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-17T10:04:52Z"
+  },
+  {
+    "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+    "url": "https://karea.app",
     "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-16T16:09:57Z"
-  },
-  {
-    "title": "Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "points": 119,
-    "numComments": 48,
-    "createdAt": "2026-12-16T16:03:28Z"
-  },
-  {
-    "title": "DeepSeek v4.1 Flash 1214 Benchmarks Up on Artifical Analysis",
-    "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-16T16:02:43Z"
-  },
-  {
-    "title": "Show HN: Hushfall – I directed AI agents to build a 68-map FPS for the browser",
-    "url": "https://sumosizedginger.github.io/Hushfall/",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-16T16:01:42Z"
-  },
-  {
-    "title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
-    "url": "https://relayhttp.com",
-    "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-16T16:01:11Z"
+    "createdAt": "2026-12-17T09:59:01Z"
   },
   {
-    "title": "Borrowed browser: AI agents got into at least 9 of 26 targets from a web archive",
-    "url": "https://cygient.com/research/what-ai-agents-got-into-web-archive",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-16T16:00:04Z"
+    "title": "Autohand Code Desktop – make it yours",
+    "url": "https://autohand.ai/code/desktop/",
+    "points": 3,
+    "numComments": 2,
+    "createdAt": "2026-12-17T09:54:52Z"
   }
 ]
