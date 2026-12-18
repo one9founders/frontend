@@ -1,142 +1,142 @@
 [
   {
-    "title": "Open models had a moment this year: Here's what you need to know about them",
-    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T12:14:37Z"
-  },
-  {
-    "title": "Overtone – Collaborative Programmable Music",
-    "url": "https://overtone.github.io/?googsrc=ai-uk",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T12:13:25Z"
-  },
-  {
-    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him",
-    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-    "points": 1,
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "points": 2,
     "numComments": 1,
-    "createdAt": "2026-12-17T12:08:20Z"
+    "createdAt": "2026-12-18T11:48:23Z"
   },
   {
-    "title": "AI Questions (Benedict Evans presentation) [pdf]",
-    "url": "https://static1.squarespace.com/static/50363cf324ac8e905e7df861/t/6afe293472e19d05894f58bb/1795041588199/2026+11+AI+Questions.pdf",
+    "title": "Why AI agents stall on real websites: five rounds of field testing",
+    "url": "https://ethos-browser.com/blog/five-rounds-of-agent-field-testing",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-17T12:08:13Z"
+    "createdAt": "2026-12-18T11:38:15Z"
   },
   {
-    "title": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
-    "url": "https://parfumtracker.app/en",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T11:56:19Z"
-  },
-  {
-    "title": "AI Pentest Agents Are Now Running Supply Chain Attacks",
-    "url": "https://safedep.io/blog/artex-in-the-wild",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-17T11:50:20Z"
-  },
-  {
-    "title": "The AI-powered tech that could help us see around corners",
-    "url": "https://www.bbc.com/future/article/20261215-the-ai-with-a-superpower-seeing-around-corners",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-17T11:49:34Z"
-  },
-  {
-    "title": "Do you notice any change in the quality of software around you?",
-    "url": "",
-    "points": 5,
-    "numComments": 3,
-    "createdAt": "2026-12-17T11:44:23Z"
-  },
-  {
-    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-17T11:32:09Z"
-  },
-  {
-    "title": "Show HN: New Day – open-source ERP built for AI agents, deterministic ledger",
-    "url": "https://github.com/integrated-ee/newday-erp",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T11:30:25Z"
-  },
-  {
-    "title": "Show HN: MyShell – Desktop shell workspace with smart context and AI power",
-    "url": "https://myshell.app/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T11:29:45Z"
-  },
-  {
-    "title": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
-    "url": "https://atacama.sh/app",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T11:22:02Z"
-  },
-  {
-    "title": "Workers with Bodycams Are Training AI to Do Their Jobs",
-    "url": "https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-17T11:07:00Z"
-  },
-  {
-    "title": "Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI",
-    "url": "https://github.com/inoion/Stream-Next-Fest",
-    "points": 3,
-    "numComments": 1,
-    "createdAt": "2026-12-17T10:51:28Z"
-  },
-  {
-    "title": "Higgsfield built a fast-growing business around AI video",
-    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T10:42:03Z"
-  },
-  {
-    "title": "I got tired of \"free\" AI sites asking for money, so I made my own true list",
-    "url": "https://freeainexus.com",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T10:36:32Z"
-  },
-  {
-    "title": "Google to pay $1B and allow US schools to turn off AI mode as part of FTC deal",
-    "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-    "points": 4,
-    "numComments": 0,
-    "createdAt": "2026-12-17T10:17:38Z"
-  },
-  {
-    "title": "GPT-6.3 Astra reconstructed shredded documents from a pile of paper fragments",
-    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
-    "url": "https://karea.app",
+    "title": "New Gemini Agent",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-17T09:59:01Z"
+    "createdAt": "2026-12-18T11:27:22Z"
   },
   {
-    "title": "Autohand Code Desktop – make it yours",
-    "url": "https://autohand.ai/code/desktop/",
+    "title": "Show HN: Extracting the Library of Congress' Newspapers",
+    "url": "https://snewpapers.com/connect",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-18T11:05:17Z"
+  },
+  {
+    "title": "Revolte: Always-On Software Factory",
+    "url": "https://revolte.ai",
+    "points": 1,
+    "numComments": 2,
+    "createdAt": "2026-12-18T11:01:23Z"
+  },
+  {
+    "title": "Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
+    "url": "https://norynta.github.io/agent-cost-audit/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-18T10:57:38Z"
+  },
+  {
+    "title": "DeepSeek's 3FS adds erasure coding and a dedicated KV cache client",
+    "url": "https://github.com/deepseek-ai/3FS/tree/vnext",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-18T10:55:48Z"
+  },
+  {
+    "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+    "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+    "points": 2,
+    "numComments": 1,
+    "createdAt": "2026-12-18T10:52:02Z"
+  },
+  {
+    "title": "I Split My Personal AI Stack Instead of Using OpenAI Dots",
+    "url": "https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/",
+    "points": 1,
+    "numComments": 1,
+    "createdAt": "2026-12-18T10:46:12Z"
+  },
+  {
+    "title": "Show HN: XTeam – A task board where the devs are AI agents",
+    "url": "https://github.com/odosui/xteam/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-18T10:44:32Z"
+  },
+  {
+    "title": "WSP MCP: AI-Powered WordPress Website Management",
+    "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-18T10:44:14Z"
+  },
+  {
+    "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
+    "url": "https://github.com/nkopylov/hindsight-go-port/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-18T10:38:57Z"
+  },
+  {
+    "title": "Show HN: AI Ratings Request for Comment",
+    "url": "",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-18T10:38:09Z"
+  },
+  {
+    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+    "url": "https://valuationvertigo.com",
+    "points": 12,
+    "numComments": 3,
+    "createdAt": "2026-12-18T10:33:35Z"
+  },
+  {
+    "title": "Vaadin 25.4: Production-ready AI, video and audio",
+    "url": "https://vaadin.com/blog/vaadin-25-4-release",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-18T10:25:30Z"
+  },
+  {
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
     "points": 3,
     "numComments": 2,
-    "createdAt": "2026-12-17T09:54:52Z"
+    "createdAt": "2026-12-18T09:54:59Z"
+  },
+  {
+    "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+    "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+    "points": 7,
+    "numComments": 0,
+    "createdAt": "2026-12-18T09:50:47Z"
+  },
+  {
+    "title": "Dodaios translates messy pormpts into engineered briefs for codong agents",
+    "url": "https://dodaios.ai/",
+    "points": 4,
+    "numComments": 0,
+    "createdAt": "2026-12-18T09:39:03Z"
+  },
+  {
+    "title": "Ask HN: Does AI unblock research on EM-field interaction with Proteins?",
+    "url": "",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-18T09:38:28Z"
+  },
+  {
+    "title": "Liminode – Pioneering Noetic AI",
+    "url": "https://liminode.com/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-18T09:31:10Z"
   }
 ]
