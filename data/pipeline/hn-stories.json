@@ -1,142 +1,142 @@
 [
   {
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-18T11:48:23Z"
-  },
-  {
-    "title": "Why AI agents stall on real websites: five rounds of field testing",
-    "url": "https://ethos-browser.com/blog/five-rounds-of-agent-field-testing",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-18T11:38:15Z"
-  },
-  {
-    "title": "New Gemini Agent",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-18T11:27:22Z"
-  },
-  {
-    "title": "Show HN: Extracting the Library of Congress' Newspapers",
-    "url": "https://snewpapers.com/connect",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-18T11:05:17Z"
-  },
-  {
-    "title": "Revolte: Always-On Software Factory",
-    "url": "https://revolte.ai",
-    "points": 1,
-    "numComments": 2,
-    "createdAt": "2026-12-18T11:01:23Z"
-  },
-  {
-    "title": "Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
-    "url": "https://norynta.github.io/agent-cost-audit/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-18T10:57:38Z"
-  },
-  {
-    "title": "DeepSeek's 3FS adds erasure coding and a dedicated KV cache client",
-    "url": "https://github.com/deepseek-ai/3FS/tree/vnext",
+    "title": "Defensive Public Domain – a solution against AI slop to protect PD?",
+    "url": "https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt",
     "points": 1,
     "numComments": 1,
-    "createdAt": "2026-12-18T10:55:48Z"
+    "createdAt": "2026-12-19T11:16:02Z"
   },
   {
-    "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-    "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-    "points": 2,
+    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
+    "url": "https://aruvisoft.in/ottu",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T11:02:39Z"
+  },
+  {
+    "title": "Agent-Crash-Test: Dockerized UI Sandboxes for Browser AI Agents",
+    "url": "https://github.com/halimasayed-ops/agent-crash-test",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T10:49:15Z"
+  },
+  {
+    "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+    "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+    "points": 5,
     "numComments": 1,
-    "createdAt": "2026-12-18T10:52:02Z"
+    "createdAt": "2026-12-19T10:41:46Z"
   },
   {
-    "title": "I Split My Personal AI Stack Instead of Using OpenAI Dots",
-    "url": "https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-18T10:46:12Z"
-  },
-  {
-    "title": "Show HN: XTeam – A task board where the devs are AI agents",
-    "url": "https://github.com/odosui/xteam/",
+    "title": "Commit or die: durable AI agents that survive restarts",
+    "url": "https://folk.software/blog/commit-or-die",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-18T10:44:32Z"
+    "createdAt": "2026-12-19T10:36:06Z"
   },
   {
-    "title": "WSP MCP: AI-Powered WordPress Website Management",
-    "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-18T10:44:14Z"
-  },
-  {
-    "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
-    "url": "https://github.com/nkopylov/hindsight-go-port/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-18T10:38:57Z"
-  },
-  {
-    "title": "Show HN: AI Ratings Request for Comment",
+    "title": "Octorun: Run in AI agents in cloud on your hardware",
     "url": "",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-18T10:38:09Z"
+    "createdAt": "2026-12-19T10:32:31Z"
   },
   {
-    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-    "url": "https://valuationvertigo.com",
-    "points": 12,
+    "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
+    "url": "https://github.com/elreco/opendive",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T10:23:48Z"
+  },
+  {
+    "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
+    "url": "",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T10:23:34Z"
+  },
+  {
+    "title": "Show HN: Breach – a social media platform for humpback whales",
+    "url": "https://breach.blue",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T10:13:27Z"
+  },
+  {
+    "title": "'Late stage': Anthropic hunger striker is down 28 pounds, and weaker",
+    "url": "https://missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender/",
+    "points": 5,
+    "numComments": 0,
+    "createdAt": "2026-12-19T10:07:12Z"
+  },
+  {
+    "title": "Eternego – an AI that learns how you work and works that way",
+    "url": "https://eternego.ai",
+    "points": 1,
     "numComments": 3,
-    "createdAt": "2026-12-18T10:33:35Z"
+    "createdAt": "2026-12-19T10:06:16Z"
   },
   {
-    "title": "Vaadin 25.4: Production-ready AI, video and audio",
-    "url": "https://vaadin.com/blog/vaadin-25-4-release",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-18T10:25:30Z"
-  },
-  {
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "points": 3,
-    "numComments": 2,
-    "createdAt": "2026-12-18T09:54:59Z"
-  },
-  {
-    "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-    "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-    "points": 7,
-    "numComments": 0,
-    "createdAt": "2026-12-18T09:50:47Z"
-  },
-  {
-    "title": "Dodaios translates messy pormpts into engineered briefs for codong agents",
-    "url": "https://dodaios.ai/",
-    "points": 4,
-    "numComments": 0,
-    "createdAt": "2026-12-18T09:39:03Z"
-  },
-  {
-    "title": "Ask HN: Does AI unblock research on EM-field interaction with Proteins?",
+    "title": "Ask HN: Position of AI use disclosure text",
     "url": "",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-18T09:38:28Z"
+    "createdAt": "2026-12-19T10:05:20Z"
   },
   {
-    "title": "Liminode – Pioneering Noetic AI",
-    "url": "https://liminode.com/",
+    "title": "Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it",
+    "url": "https://ctrlwhy.web.app",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-18T09:31:10Z"
+    "createdAt": "2026-12-19T09:54:56Z"
+  },
+  {
+    "title": "Escalating Battle Against AI Deepfakes Mandates Smart Streaming Decisions",
+    "url": "https://www.red5.net/blog/escalating-battle-against-ai-deepfakes-mandates-smart-streaming-decisions/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T09:51:12Z"
+  },
+  {
+    "title": "Elad GIL: AI 10x in 2027",
+    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T09:37:24Z"
+  },
+  {
+    "title": "Loyal Pack of Pups, our 35B MoE ternary model based on Qwen 4 35B-A3B",
+    "url": "https://loyal.ai/packofpups",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T09:25:12Z"
+  },
+  {
+    "title": "Anthropic expands Claude safeguards on AI research",
+    "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-19T08:50:35Z"
+  },
+  {
+    "title": "Show HN: Control AI agents on your Mac with iPhone",
+    "url": "https://www.macremote.io",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-19T08:27:15Z"
+  },
+  {
+    "title": "Show HN: Measuring AI in stock photo search with two result counts",
+    "url": "https://github.com/inoion/synthetic-stock-index",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-19T07:55:29Z"
+  },
+  {
+    "title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
+    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+    "points": 5,
+    "numComments": 1,
+    "createdAt": "2026-12-19T07:50:55Z"
   }
 ]
