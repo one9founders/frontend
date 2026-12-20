@@ -1,142 +1,142 @@
 [
   {
-    "title": "Defensive Public Domain – a solution against AI slop to protect PD?",
-    "url": "https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt",
+    "title": "We Put a Tracking Device on an Aircraft Carrier [video]",
+    "url": "https://www.youtube.com/watch?v=oPD66dnnJoU",
     "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T11:30:46Z"
+  },
+  {
+    "title": "GOODY-2 The world's most responsible AI model",
+    "url": "https://www.goody2.ai/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T11:30:42Z"
+  },
+  {
+    "title": "Show HN: Skiplight – Non line of sight optical communication in the browser",
+    "url": "https://sparkyniner.github.io/skiplight/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T11:22:42Z"
+  },
+  {
+    "title": "Ask HN: Is x.com currently a bubble of AI hype?",
+    "url": "",
+    "points": 2,
     "numComments": 1,
-    "createdAt": "2026-12-19T11:16:02Z"
+    "createdAt": "2026-12-20T11:19:03Z"
   },
   {
-    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
-    "url": "https://aruvisoft.in/ottu",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T11:02:39Z"
-  },
-  {
-    "title": "Agent-Crash-Test: Dockerized UI Sandboxes for Browser AI Agents",
-    "url": "https://github.com/halimasayed-ops/agent-crash-test",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T10:49:15Z"
-  },
-  {
-    "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
-    "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
-    "points": 5,
-    "numComments": 1,
-    "createdAt": "2026-12-19T10:41:46Z"
-  },
-  {
-    "title": "Commit or die: durable AI agents that survive restarts",
-    "url": "https://folk.software/blog/commit-or-die",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T10:36:06Z"
-  },
-  {
-    "title": "Octorun: Run in AI agents in cloud on your hardware",
+    "title": "PromptLayer AI provider API keys exposed and abused",
     "url": "",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-19T10:32:31Z"
+    "createdAt": "2026-12-20T11:11:20Z"
   },
   {
-    "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
-    "url": "https://github.com/elreco/opendive",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T10:23:48Z"
-  },
-  {
-    "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
-    "url": "",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T10:23:34Z"
-  },
-  {
-    "title": "Show HN: Breach – a social media platform for humpback whales",
-    "url": "https://breach.blue",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T10:13:27Z"
-  },
-  {
-    "title": "'Late stage': Anthropic hunger striker is down 28 pounds, and weaker",
-    "url": "https://missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender/",
-    "points": 5,
-    "numComments": 0,
-    "createdAt": "2026-12-19T10:07:12Z"
-  },
-  {
-    "title": "Eternego – an AI that learns how you work and works that way",
-    "url": "https://eternego.ai",
-    "points": 1,
-    "numComments": 3,
-    "createdAt": "2026-12-19T10:06:16Z"
-  },
-  {
-    "title": "Ask HN: Position of AI use disclosure text",
-    "url": "",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T10:05:20Z"
-  },
-  {
-    "title": "Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it",
-    "url": "https://ctrlwhy.web.app",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T09:54:56Z"
-  },
-  {
-    "title": "Escalating Battle Against AI Deepfakes Mandates Smart Streaming Decisions",
-    "url": "https://www.red5.net/blog/escalating-battle-against-ai-deepfakes-mandates-smart-streaming-decisions/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T09:51:12Z"
-  },
-  {
-    "title": "Elad GIL: AI 10x in 2027",
-    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T09:37:24Z"
-  },
-  {
-    "title": "Loyal Pack of Pups, our 35B MoE ternary model based on Qwen 4 35B-A3B",
-    "url": "https://loyal.ai/packofpups",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-19T09:25:12Z"
-  },
-  {
-    "title": "Anthropic expands Claude safeguards on AI research",
-    "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
+    "title": "Doctors Fear AI Could Hurt Patients, but They're Still Training It",
+    "url": "https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/",
     "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-19T08:50:35Z"
+    "createdAt": "2026-12-20T11:06:24Z"
   },
   {
-    "title": "Show HN: Control AI agents on your Mac with iPhone",
-    "url": "https://www.macremote.io",
+    "title": "A clinical psychiatrist's take on AI 'brain fry'",
+    "url": "https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/",
+    "points": 3,
+    "numComments": 2,
+    "createdAt": "2026-12-20T10:53:56Z"
+  },
+  {
+    "title": "TestGuru Achieved 2.0 GHz (500 ps Clock Period) on picorv32",
+    "url": "https://github.com/verifai-ai/testguru-picorv32",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-19T08:27:15Z"
+    "createdAt": "2026-12-20T10:36:57Z"
   },
   {
-    "title": "Show HN: Measuring AI in stock photo search with two result counts",
-    "url": "https://github.com/inoion/synthetic-stock-index",
+    "title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+    "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+    "points": 3,
+    "numComments": 1,
+    "createdAt": "2026-12-20T10:34:49Z"
+  },
+  {
+    "title": "Rushing Toward the AI Wave",
+    "url": "https://www.dewolff.co/journal/rushing-toward-the-ai-wave-2026-12-19-005b6f",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T10:34:16Z"
+  },
+  {
+    "title": "After opening up (follow up on \"how and why AI affected my mental health\")",
+    "url": "https://isellsoap.net/articles/after-opening-up/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-19T07:55:29Z"
+    "createdAt": "2026-12-20T10:32:08Z"
   },
   {
-    "title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
-    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-    "points": 5,
-    "numComments": 1,
-    "createdAt": "2026-12-19T07:50:55Z"
+    "title": "Trump aims to cement lax methane rules for oil and gas",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-20T10:30:06Z"
+  },
+  {
+    "title": "AI 10x acceleration in 2027. Why all that hype?",
+    "url": "",
+    "points": 1,
+    "numComments": 2,
+    "createdAt": "2026-12-20T10:26:03Z"
+  },
+  {
+    "title": "LivenDB: The database for data in motion – built for people and AI agents",
+    "url": "",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T10:01:14Z"
+  },
+  {
+    "title": "UpDive – Open-source Skydive-like AI desktop MCP plugin for Antigravity IDE",
+    "url": "https://github.com/DrCarmine/UpDive",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T09:39:21Z"
+  },
+  {
+    "title": "ArXiv has suspended my account",
+    "url": "",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-20T09:23:58Z"
+  },
+  {
+    "title": "Second Google engineer resigns publicly amid AI concerns",
+    "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+    "points": 4,
+    "numComments": 0,
+    "createdAt": "2026-12-20T08:47:00Z"
+  },
+  {
+    "title": "Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)",
+    "url": "https://aimiracle.lushha21.workers.dev",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T08:43:45Z"
+  },
+  {
+    "title": "2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI",
+    "url": "https://www.youtube.com/watch?v=HEcgfYmVHBw",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-20T08:29:19Z"
+  },
+  {
+    "title": "The state of mathematics and AI [video]",
+    "url": "https://www.youtube.com/watch?v=mM-j6xI2rsk",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-20T08:28:24Z"
   }
 ]
