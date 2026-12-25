@@ -1,142 +1,142 @@
 [
   {
-    "title": "Massively Collaborative Mathematics in the AI Era",
-    "url": "https://arxiv.org/abs/2612.38135",
+    "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+    "url": "https://github.com/kalaksi/lightkeeper/",
     "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-25T12:50:20Z"
+  },
+  {
+    "title": "Show HN: Prediction Markets for (Lean) Math",
+    "url": "https://qedmarket.com/",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-25T12:33:43Z"
+  },
+  {
+    "title": "How Perplexity made sessions faster",
+    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-25T12:30:48Z"
+  },
+  {
+    "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+    "url": "https://github.com/syrax90/mobaide",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-25T12:30:32Z"
+  },
+  {
+    "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+    "url": "https://github.com/rgcglobalnetservices/agentvitrina",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-25T12:26:47Z"
+  },
+  {
+    "title": "Why AI giants publicize their own nightmares",
+    "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-25T12:19:40Z"
+  },
+  {
+    "title": "NASA Goes Picking for SR-71 Parts at Museums",
+    "url": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
+    "points": 4,
+    "numComments": 0,
+    "createdAt": "2026-12-25T11:59:45Z"
+  },
+  {
+    "title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
+    "url": "https://www.youtube.com/watch?v=jnURKe-svn0",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-25T11:56:58Z"
+  },
+  {
+    "title": "4 months of running Pet's blog",
+    "url": "",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-25T11:45:42Z"
+  },
+  {
+    "title": "Show HN: Open-source Pixel Art games harness",
+    "url": "https://pixelart.studio/",
+    "points": 18,
+    "numComments": 9,
+    "createdAt": "2026-12-25T11:34:31Z"
+  },
+  {
+    "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+    "url": "https://github.com/ZainYoussef/Ephem",
+    "points": 2,
     "numComments": 1,
-    "createdAt": "2026-12-24T12:57:17Z"
+    "createdAt": "2026-12-25T11:30:14Z"
   },
   {
-    "title": "Show HN: My son and I built a browser flight game and you can fly Santa's sleigh",
-    "url": "https://airlinesfun.com",
-    "points": 1,
+    "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+    "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+    "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-24T12:54:42Z"
+    "createdAt": "2026-12-25T11:26:48Z"
   },
   {
-    "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+    "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
+    "url": "https://i2y.github.io/orochi/",
     "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-24T12:52:00Z"
+    "numComments": 1,
+    "createdAt": "2026-12-25T11:23:02Z"
   },
   {
-    "title": "Can an AI learn what to remember without seeing the questions?",
-    "url": "https://arxiv.org/abs/2612.37536",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-24T12:48:52Z"
+    "title": "More AI requires more mathematicians",
+    "url": "https://www.science.org/doi/10.1126/science.aen5026",
+    "points": 3,
+    "numComments": 1,
+    "createdAt": "2026-12-25T11:05:36Z"
   },
   {
-    "title": "To Understand A.I.'S Leap Forward in 2026, Watch It Play These Games",
-    "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-24T12:47:00Z"
-  },
-  {
-    "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
-    "url": "https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models",
+    "title": "Tiny Amsterdam Airport",
+    "url": "https://minischiphol.nl/",
     "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-24T12:40:15Z"
-  },
-  {
-    "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
-    "url": "https://opennoe.com/",
-    "points": 1,
     "numComments": 2,
-    "createdAt": "2026-12-24T12:40:07Z"
+    "createdAt": "2026-12-25T11:03:16Z"
   },
   {
-    "title": "The Muggles Who Never Left – AI allows fans to roam inside Harry Potter's world",
-    "url": "https://www.vulture.com/article/harry-potter-fans-are-using-ai-to-make-their-own-hogwarts.html",
-    "points": 2,
+    "title": "Ask HN: Is it possible to rewrite legacy project with AI?",
+    "url": "",
+    "points": 4,
+    "numComments": 6,
+    "createdAt": "2026-12-25T10:41:41Z"
+  },
+  {
+    "title": "AI weddings and a daughter: A human-designed problem, not machine consciousness",
+    "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/",
+    "points": 6,
     "numComments": 1,
-    "createdAt": "2026-12-24T12:30:43Z"
+    "createdAt": "2026-12-25T10:28:51Z"
   },
   {
-    "title": "How A.I. Is Reshaping the Corporate Org Chart",
-    "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-24T12:24:01Z"
-  },
-  {
-    "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-    "points": 2,
-    "numComments": 1,
-    "createdAt": "2026-12-24T12:23:51Z"
-  },
-  {
-    "title": "Use Several AI Accounts in Claude Code Without Mixing Them Up",
-    "url": "https://sergentanguc.com/blog/aystack-one-port-many-ai-accounts/",
-    "points": 1,
-    "numComments": 1,
-    "createdAt": "2026-12-24T12:13:40Z"
-  },
-  {
-    "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
-    "url": "https://thewingthewong.github.io/shredproof/web/",
+    "title": "South Korea says suspected AI hack exposes data of 860k travellers",
+    "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-24T11:58:29Z"
+    "createdAt": "2026-12-25T09:51:33Z"
   },
   {
-    "title": "India weighs easing pilot, fleet rules for new airlines",
-    "url": "https://www.reuters.com/world/india/india-weighs-easing-pilot-fleet-rules-new-airlines-sources-say-2026-12-24/",
-    "points": 2,
+    "title": "LARL-1.0: A Copyright License Requiring Reciprocity for AI Training",
+    "url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0/",
+    "points": 4,
     "numComments": 1,
-    "createdAt": "2026-12-24T11:36:42Z"
+    "createdAt": "2026-12-25T09:19:03Z"
   },
   {
-    "title": "Quality gates for AI agents: block a release when evals fail",
-    "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
-    "points": 1,
+    "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+    "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "points": 5,
     "numComments": 0,
-    "createdAt": "2026-12-24T11:35:18Z"
-  },
-  {
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "points": 218,
-    "numComments": 148,
-    "createdAt": "2026-12-24T11:33:09Z"
-  },
-  {
-    "title": "You Can't Project-Manage Your Way to AI-Native",
-    "url": "https://blog.afoot.net/p/you-cant-project-manage-your-way",
-    "points": 3,
-    "numComments": 0,
-    "createdAt": "2026-12-24T11:29:20Z"
-  },
-  {
-    "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-    "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-    "points": 12,
-    "numComments": 3,
-    "createdAt": "2026-12-24T11:16:44Z"
-  },
-  {
-    "title": "What 1,877 AI training listings pay by field",
-    "url": "https://skillfrog.io/articles/what-1877-ai-training-listings-actually-pay",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-24T11:11:11Z"
-  },
-  {
-    "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
-    "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-    "points": 3,
-    "numComments": 1,
-    "createdAt": "2026-12-24T11:07:32Z"
-  },
-  {
-    "title": "Show HN: Offloop – AI Native Slack",
-    "url": "https://offloop.org/",
-    "points": 3,
-    "numComments": 1,
-    "createdAt": "2026-12-24T11:02:34Z"
+    "createdAt": "2026-12-25T08:58:27Z"
   }
 ]
