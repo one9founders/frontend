@@ -1,142 +1,142 @@
 [
   {
-    "title": "Ask HN: What are your low/no AI side projects?",
+    "title": "TranslatePress vs. Gato AI Translations: I Tested Both on the Same Blog [video]",
+    "url": "https://www.youtube.com/watch?v=IhmVQieu-RI",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-29T14:23:32Z"
+  },
+  {
+    "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
+    "url": "https://github.com/randomNinja64/NyoCoder",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-29T14:20:05Z"
+  },
+  {
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "points": 21,
+    "numComments": 1,
+    "createdAt": "2026-12-29T14:16:35Z"
+  },
+  {
+    "title": "\"Permanent capital\" investment firms transforming legacy companies with AI",
+    "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-29T14:15:37Z"
+  },
+  {
+    "title": "Ask HN: If you fear AI doom what do you do against it? What can I do against it?",
     "url": "",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-28T15:25:15Z"
+    "createdAt": "2026-12-29T14:08:32Z"
   },
   {
-    "title": "Show HN: LanzAudio – Free AI-narrated history, classics and sleep stories",
-    "url": "https://lanzaudio.app/library",
+    "title": "Show HN: RedactLatch – Local, zero-network secret redactor for AI chats",
+    "url": "https://redactlatch.llmcosthub.com/",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:51:38Z"
+  },
+  {
+    "title": "Show HN: Yamori – Stop AI slop, see your codebase as a plain-language map",
+    "url": "https://try-yamori.dev/",
+    "points": 3,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:50:54Z"
+  },
+  {
+    "title": "Don't buy a 96GB GPU without fast NVMe: 482B MAGI-2 benchmark on RTX PRO 6000",
+    "url": "https://aifrontierdb.com/briefs/2026-12-29-rtx-pro-6000-magi-2-first-hand-benchmark/",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-28T15:17:39Z"
+    "createdAt": "2026-12-29T13:49:57Z"
   },
   {
-    "title": "Why AI labs want to slow down",
-    "url": "https://twitter.com/machinestein/status/2137566095917846733",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-28T15:12:16Z"
-  },
-  {
-    "title": "Meerkat the Operational Agent Platform",
-    "url": "https://rkat.ai/#platform",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-28T15:07:18Z"
-  },
-  {
-    "title": "Hollywood inches toward acceptance of AI",
-    "url": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-28T14:58:20Z"
-  },
-  {
-    "title": "The Myth of the AI Miracle",
-    "url": "https://time.com/article/2026/12/21/the-myth-of-the-ai-miracle/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-28T14:51:36Z"
-  },
-  {
-    "title": "Across 210k+ startups, .ai beats .com in all 5 cohort years; 72.2% of .xyz die",
-    "url": "https://killrate.wiki/reports/tld-choice-startup-survival-2026",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-28T14:48:39Z"
-  },
-  {
-    "title": "Show HN: Water Marbling in the Browser (open source)",
-    "url": "https://marbler.corporateshill.com/welcome",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-28T14:48:38Z"
-  },
-  {
-    "title": "Pangram Is Just Good Enough to Be Dangerous",
-    "url": "https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html",
-    "points": 1,
-    "numComments": 2,
-    "createdAt": "2026-12-28T14:47:47Z"
-  },
-  {
-    "title": "America's 5k Forgotten Airports",
-    "url": "https://readkinetic.substack.com/p/americas-5000-forgotten-airports",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-28T14:45:31Z"
-  },
-  {
-    "title": "Absolute Shtuki – Are Numbers Just Shadows?",
-    "url": "https://www.scienceforums.net/topic/140693-absolute-shtuki-numbers-are-shadows/",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-28T14:34:44Z"
-  },
-  {
-    "title": "Veda: The First AI Native Operating System Released v0.2.0",
-    "url": "https://github.com/vahmoh/Veda",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-28T14:31:41Z"
-  },
-  {
-    "title": "Ask HN: What's your optimistic take on Software Engineering going forward?",
-    "url": "",
-    "points": 22,
-    "numComments": 53,
-    "createdAt": "2026-12-28T14:30:45Z"
-  },
-  {
-    "title": "Ask HN: Which metaphysical world-view underlies your beliefs about AI?",
-    "url": "",
+    "title": "Show HN:Free security skills for AI agents (MIT, open source)",
+    "url": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
     "points": 2,
     "numComments": 1,
-    "createdAt": "2026-12-28T14:24:29Z"
+    "createdAt": "2026-12-29T13:49:40Z"
   },
   {
-    "title": "Show HN: I Built an AI Editor That Finds the Hook Inside Your Own Reel",
-    "url": "https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook",
-    "points": 2,
+    "title": "IntakeLoop–Drop-in form with voice-to-form, AI triage, and encrypted storage",
+    "url": "https://intakeloop.dev",
+    "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-28T14:22:37Z"
+    "createdAt": "2026-12-29T13:46:15Z"
   },
   {
-    "title": "The AI Bubble Needs a Monopoly",
-    "url": "https://michael-hudson.com/2026/12/the-ai-bubble-needs-a-monopoly/",
+    "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+    "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+    "points": 4,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:43:52Z"
+  },
+  {
+    "title": "AI will take us out of the scientific stagnation",
+    "url": "https://lemire.me/blog/2026/12/29/ai-will-take-us-out-of-the-scientific-stagnation/",
+    "points": 5,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:42:41Z"
+  },
+  {
+    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-28T14:18:37Z"
+    "createdAt": "2026-12-29T13:33:18Z"
   },
   {
-    "title": "US launches airstrikes on Cuba after threatening the island for months",
-    "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
-    "points": 7,
-    "numComments": 1,
-    "createdAt": "2026-12-28T14:12:10Z"
-  },
-  {
-    "title": "I Am Leaving AI's Walled Gardens",
-    "url": "https://nicolamanzini.com/leaving-ais-walled-gardens/",
+    "title": "AIPro Football Stats",
+    "url": "https://aiprofootballstats.com/",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-28T14:10:55Z"
+    "createdAt": "2026-12-29T13:32:26Z"
   },
   {
-    "title": "Who does your AI serve?",
-    "url": "https://ideas.imbue.com/p/who-does-your-ai-serve",
-    "points": 2,
+    "title": "Show HN: VaultNote v1.1, offline multi-speaker transcription on iPhone (Swift 6)",
+    "url": "https://vaultnoteapp.com/offline-transcription-iphone-airplane-mode/",
+    "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-28T14:06:41Z"
+    "createdAt": "2026-12-29T13:31:22Z"
   },
   {
-    "title": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
-    "url": "https://github.com/arora-raghav/ai-council",
-    "points": 2,
+    "title": "Show HN: Airtight – Zero-dependency CLI and multi-agent workflow skill",
+    "url": "https://github.com/Nibecar-Cofeben/airtight",
+    "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-28T14:03:37Z"
+    "createdAt": "2026-12-29T13:30:18Z"
+  },
+  {
+    "title": "OpenCode 2.7",
+    "url": "https://opencode.ai/changelog/v2.7.0",
+    "points": 4,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:23:10Z"
+  },
+  {
+    "title": "Show HN: Soltraya, governed execution for AI agents that cannot exceed intent",
+    "url": "https://soltraya.com",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:22:28Z"
+  },
+  {
+    "title": "AI generated misinformation circulates online in hours after US attack on Cuba",
+    "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+    "points": 10,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:20:44Z"
+  },
+  {
+    "title": "Black Myth: Wukong's Creator Just Wrote a Viral AI Manifesto",
+    "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+    "points": 5,
+    "numComments": 0,
+    "createdAt": "2026-12-29T13:14:23Z"
   }
 ]
