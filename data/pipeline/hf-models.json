@@ -2,351 +2,351 @@
   {
     "id": "TelegramMessenger/TinyASR",
     "downloads": 0,
-    "likes": 2548,
+    "likes": 3521,
     "pipeline_tag": "automatic-speech-recognition",
     "lastModified": "2026-12-29T14:22:39.000Z"
   },
   {
-    "id": "zai-org/GLM-5.4",
-    "downloads": 19682,
-    "likes": 1384,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-23T15:32:13.000Z"
+    "id": "openbmb/MiniCPM-o-5_5",
+    "downloads": 702,
+    "likes": 896,
+    "pipeline_tag": "any-to-any",
+    "lastModified": "2026-12-31T11:03:29.000Z"
   },
   {
     "id": "FermionResearch/Neutrino-2",
-    "downloads": 17366,
-    "likes": 1071,
+    "downloads": 19361,
+    "likes": 1213,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-12-27T00:07:01.000Z"
   },
   {
-    "id": "meta-models/Muse-Glimmer-1.5-30B",
-    "downloads": 99263,
-    "likes": 2459,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-18T21:19:44.000Z"
-  },
-  {
     "id": "Qwen/Qwen4-35B-A3B",
-    "downloads": 600651,
-    "likes": 12400,
+    "downloads": 620206,
+    "likes": 12605,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-08T06:25:25.000Z"
   },
   {
-    "id": "openbmb/MiniCPM-o-5_5",
-    "downloads": 43,
-    "likes": 575,
-    "pipeline_tag": "any-to-any",
-    "lastModified": "2026-12-30T06:04:23.000Z"
-  },
-  {
-    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "downloads": 57587,
-    "likes": 3211,
+    "id": "meta-models/Muse-Glimmer-1.5-30B",
+    "downloads": 106653,
+    "likes": 2591,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-21T09:41:08.000Z"
-  },
-  {
-    "id": "neuphonic/neutts-mini-1",
-    "downloads": 14764,
-    "likes": 851,
-    "pipeline_tag": "text-to-speech",
-    "lastModified": "2026-12-29T13:34:34.000Z"
+    "lastModified": "2026-12-18T21:19:44.000Z"
   },
   {
     "id": "sand-ai/MAGI-2",
-    "downloads": 80,
-    "likes": 566,
+    "downloads": 1113,
+    "likes": 662,
     "pipeline_tag": "text-to-video",
     "lastModified": "2026-12-29T03:48:46.000Z"
   },
   {
-    "id": "tencent/Hy4.1-flash",
-    "downloads": 9351,
-    "likes": 708,
+    "id": "neuphonic/neutts-mini-1",
+    "downloads": 19390,
+    "likes": 981,
+    "pipeline_tag": "text-to-speech",
+    "lastModified": "2026-12-29T13:34:34.000Z"
+  },
+  {
+    "id": "zai-org/GLM-5.4",
+    "downloads": 23342,
+    "likes": 1450,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-24T08:06:30.000Z"
+    "lastModified": "2026-12-31T05:21:01.000Z"
   },
   {
     "id": "inclusionAI/Ling-3.3-flash",
-    "downloads": 5308,
-    "likes": 608,
+    "downloads": 6402,
+    "likes": 656,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-29T14:01:53.000Z"
   },
   {
+    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "downloads": 60383,
+    "likes": 3289,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-21T09:41:08.000Z"
+  },
+  {
+    "id": "unsloth/Qwen4-35B-A3B-GGUF",
+    "downloads": 50615288,
+    "likes": 5427,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-29T06:20:50.000Z"
+  },
+  {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "downloads": 256332,
-    "likes": 5607,
+    "downloads": 268634,
+    "likes": 5717,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-14T15:00:11.000Z"
   },
   {
     "id": "Lightricks/LTX-2.5",
     "downloads": 3930808,
-    "likes": 18066,
+    "likes": 18233,
     "pipeline_tag": "image-to-video",
     "lastModified": "2026-11-26T10:57:37.000Z"
   },
   {
-    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-    "downloads": 48935010,
-    "likes": 5297,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-29T06:20:50.000Z"
-  },
-  {
-    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-    "downloads": 173946,
-    "likes": 654,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-28T19:37:49.000Z"
-  },
-  {
     "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-    "downloads": 882826,
-    "likes": 442,
+    "downloads": 1108093,
+    "likes": 511,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-24T14:49:01.000Z"
   },
   {
-    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "downloads": 25566,
-    "likes": 1358,
+    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "downloads": 206344,
+    "likes": 723,
     "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-23T22:19:24.000Z"
+    "lastModified": "2026-12-31T06:12:20.000Z"
   },
   {
-    "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-    "downloads": 1600651,
-    "likes": 720,
+    "id": "tencent/Hy4.1-flash",
+    "downloads": 10681,
+    "likes": 756,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-23T06:16:05.000Z"
-  },
-  {
-    "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-    "downloads": 5233017,
-    "likes": 1411,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-21T19:47:19.000Z"
-  },
-  {
-    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "downloads": 21114061,
-    "likes": 5387,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-25T14:26:33.000Z"
-  },
-  {
-    "id": "black-forest-labs/flux-3-image-klein-comfy",
-    "downloads": 1240185,
-    "likes": 6315,
-    "pipeline_tag": "image-to-image",
-    "lastModified": "2026-11-19T14:15:46.000Z"
-  },
-  {
-    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-    "downloads": 4301820,
-    "likes": 1214,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-21T00:34:32.000Z"
-  },
-  {
-    "id": "Sauers/daughter-eim1",
-    "downloads": 4128,
-    "likes": 375,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-24T03:01:40.000Z"
-  },
-  {
-    "id": "LoyalAI/loyal-6gb",
-    "downloads": 589574,
-    "likes": 1260,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-18T14:37:42.000Z"
-  },
-  {
-    "id": "inclusionAI/Agent-Venus-35BA3B",
-    "downloads": 7776,
-    "likes": 353,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-29T06:36:43.000Z"
-  },
-  {
-    "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-    "downloads": 148178,
-    "likes": 303,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-28T10:09:44.000Z"
-  },
-  {
-    "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-    "downloads": 397773,
-    "likes": 8490,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2025-06-18T23:49:51.000Z"
+    "lastModified": "2026-12-24T08:06:30.000Z"
   },
   {
     "id": "facebook/stem-fission",
     "downloads": 0,
-    "likes": 218,
+    "likes": 335,
     "pipeline_tag": "audio-to-audio",
     "lastModified": "2026-12-30T00:04:34.000Z"
   },
   {
-    "id": "facebook/sam-3d-body-dinov3",
-    "downloads": 28404,
-    "likes": 4297,
-    "pipeline_tag": "",
-    "lastModified": "2025-12-10T18:45:19.000Z"
-  },
-  {
-    "id": "facebook/sam3",
-    "downloads": 869528,
-    "likes": 9852,
-    "pipeline_tag": "mask-generation",
-    "lastModified": "2025-11-20T22:05:08.000Z"
-  },
-  {
-    "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-    "downloads": 3034979,
-    "likes": 503,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-22T21:07:28.000Z"
-  },
-  {
-    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-    "downloads": 10308,
-    "likes": 432,
+    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "downloads": 27255,
+    "likes": 1449,
     "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-28T19:39:54.000Z"
+    "lastModified": "2026-12-23T22:19:24.000Z"
   },
   {
-    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "downloads": 647205,
-    "likes": 2084,
+    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "downloads": 21597927,
+    "likes": 5502,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-30T19:28:06.000Z"
+  },
+  {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "downloads": 1240185,
+    "likes": 6427,
     "pipeline_tag": "image-to-image",
-    "lastModified": "2026-12-09T18:20:53.000Z"
+    "lastModified": "2026-11-19T14:15:46.000Z"
+  },
+  {
+    "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "downloads": 5452011,
+    "likes": 1485,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-30T19:28:19.000Z"
+  },
+  {
+    "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+    "downloads": 198772,
+    "likes": 365,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-31T12:51:57.000Z"
+  },
+  {
+    "id": "LoyalAI/loyal-6gb",
+    "downloads": 611538,
+    "likes": 1314,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-18T14:37:42.000Z"
+  },
+  {
+    "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+    "downloads": 1775737,
+    "likes": 773,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-23T06:16:05.000Z"
+  },
+  {
+    "id": "inclusionAI/Agent-Venus-35BA3B",
+    "downloads": 9386,
+    "likes": 422,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-29T06:36:43.000Z"
+  },
+  {
+    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "downloads": 4523281,
+    "likes": 1276,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-21T00:34:32.000Z"
   },
   {
     "id": "vllm-sr/mobius-1-flash",
-    "downloads": 400,
-    "likes": 199,
+    "downloads": 828,
+    "likes": 263,
     "pipeline_tag": "zero-shot-classification",
     "lastModified": "2026-12-30T07:47:41.000Z"
   },
   {
+    "id": "facebook/sam-3d-body-dinov3",
+    "downloads": 28404,
+    "likes": 4384,
+    "pipeline_tag": "",
+    "lastModified": "2025-12-10T18:45:19.000Z"
+  },
+  {
+    "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "downloads": 390793,
+    "likes": 8585,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2025-06-18T23:49:51.000Z"
+  },
+  {
+    "id": "facebook/sam3",
+    "downloads": 869528,
+    "likes": 9930,
+    "pipeline_tag": "mask-generation",
+    "lastModified": "2025-11-20T22:05:08.000Z"
+  },
+  {
+    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "downloads": 662071,
+    "likes": 2157,
+    "pipeline_tag": "image-to-image",
+    "lastModified": "2026-12-09T18:20:53.000Z"
+  },
+  {
     "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-    "downloads": 12648693,
-    "likes": 2257,
+    "downloads": 13229152,
+    "likes": 2342,
     "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-28T18:38:07.000Z"
-  },
-  {
-    "id": "apple/FLiTo",
-    "downloads": 108317,
-    "likes": 1237,
-    "pipeline_tag": "image-to-3d",
-    "lastModified": "2026-12-21T18:18:47.000Z"
-  },
-  {
-    "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
-    "downloads": 570726,
-    "likes": 4229,
-    "pipeline_tag": "image-feature-extraction",
-    "lastModified": "2025-08-19T09:00:52.000Z"
-  },
-  {
-    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "downloads": 8096410,
-    "likes": 2989,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-22T13:31:42.000Z"
-  },
-  {
-    "id": "Zyphra/ZONOS3-Small",
-    "downloads": 136046,
-    "likes": 375,
-    "pipeline_tag": "any-to-any",
-    "lastModified": "2026-12-23T01:30:01.000Z"
-  },
-  {
-    "id": "Eas00000n/RepressedMouse",
-    "downloads": 260562,
-    "likes": 338,
-    "pipeline_tag": "image-text-to-text",
-    "lastModified": "2026-12-24T16:38:13.000Z"
-  },
-  {
-    "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "downloads": 1203756,
-    "likes": 1237,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-25T13:08:41.000Z"
-  },
-  {
-    "id": "inclusionAI/LLaDA3.0-Live",
-    "downloads": 0,
-    "likes": 146,
-    "pipeline_tag": "text-to-speech",
-    "lastModified": "2026-12-29T17:06:35.000Z"
-  },
-  {
-    "id": "subash/H3-Vanish-Anything",
-    "downloads": 2761,
-    "likes": 188,
-    "pipeline_tag": "video-to-video",
-    "lastModified": "2026-12-27T10:32:11.000Z"
-  },
-  {
-    "id": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
-    "downloads": 81931,
-    "likes": 337,
-    "pipeline_tag": "text-generation",
-    "lastModified": "2026-12-24T03:41:35.000Z"
+    "lastModified": "2026-12-31T02:27:39.000Z"
   },
   {
     "id": "Alissonerdx/MAGI-2-ComfyUI",
     "downloads": 0,
-    "likes": 159,
+    "likes": 231,
     "pipeline_tag": "text-to-video",
-    "lastModified": "2026-12-30T13:28:07.000Z"
+    "lastModified": "2026-12-31T13:44:38.000Z"
+  },
+  {
+    "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+    "downloads": 565712,
+    "likes": 4296,
+    "pipeline_tag": "image-feature-extraction",
+    "lastModified": "2025-08-19T09:00:52.000Z"
+  },
+  {
+    "id": "inclusionAI/LLaDA3.0-Live",
+    "downloads": 477,
+    "likes": 202,
+    "pipeline_tag": "text-to-speech",
+    "lastModified": "2026-12-31T09:13:52.000Z"
+  },
+  {
+    "id": "openbmb/MiniCPM-o-5_5-gguf",
+    "downloads": 32101,
+    "likes": 168,
+    "pipeline_tag": "any-to-any",
+    "lastModified": "2026-12-30T03:37:12.000Z"
+  },
+  {
+    "id": "subash/H3-Vanish-Anything",
+    "downloads": 3596,
+    "likes": 247,
+    "pipeline_tag": "video-to-video",
+    "lastModified": "2026-12-27T10:32:11.000Z"
+  },
+  {
+    "id": "apple/FLiTo",
+    "downloads": 111834,
+    "likes": 1274,
+    "pipeline_tag": "image-to-3d",
+    "lastModified": "2026-12-21T18:18:47.000Z"
+  },
+  {
+    "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "downloads": 1257602,
+    "likes": 1314,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-30T19:28:19.000Z"
+  },
+  {
+    "id": "Sauers/daughter-eim1",
+    "downloads": 4631,
+    "likes": 413,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-24T03:01:40.000Z"
+  },
+  {
+    "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "downloads": 2060608,
+    "likes": 2698,
+    "pipeline_tag": "text-to-image",
+    "lastModified": "2026-12-30T15:47:01.000Z"
+  },
+  {
+    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "downloads": 8377118,
+    "likes": 3037,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-22T13:31:42.000Z"
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "downloads": 12247,
+    "likes": 470,
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-12-31T06:02:09.000Z"
+  },
+  {
+    "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+    "downloads": 3334842,
+    "likes": 543,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-22T21:07:28.000Z"
   },
   {
     "id": "LoyalAI/Loyal-Puli-1.5-30B",
-    "downloads": 2827,
-    "likes": 230,
+    "downloads": 3162,
+    "likes": 277,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-12-24T15:29:08.000Z"
   },
   {
-    "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-    "downloads": 2014293,
-    "likes": 2631,
-    "pipeline_tag": "text-to-image",
-    "lastModified": "2026-12-30T11:12:56.000Z"
-  },
-  {
     "id": "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
-    "downloads": 250120,
-    "likes": 183,
+    "downloads": 431492,
+    "likes": 219,
     "pipeline_tag": "image-text-to-text",
     "lastModified": "2026-12-28T21:44:24.000Z"
   },
   {
-    "id": "KamilPyc/gemma-4-E2B-skyfall-coreai",
-    "downloads": 37500,
-    "likes": 343,
-    "pipeline_tag": "",
-    "lastModified": "2026-12-25T20:58:48.000Z"
-  },
-  {
     "id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
-    "downloads": 117377,
-    "likes": 208,
+    "downloads": 253743,
+    "likes": 271,
     "pipeline_tag": "text-generation",
     "lastModified": "2026-12-29T13:17:53.000Z"
+  },
+  {
+    "id": "speridlabs/mundus-dev",
+    "downloads": 0,
+    "likes": 141,
+    "pipeline_tag": "image-to-3d",
+    "lastModified": "2026-12-29T20:10:54.000Z"
+  },
+  {
+    "id": "kyutai/pocket-tts",
+    "downloads": 1499,
+    "likes": 3375,
+    "pipeline_tag": "",
+    "lastModified": "2026-12-03T19:23:54.000Z"
+  },
+  {
+    "id": "inclusionAI/Agent-Venus-125BA6B",
+    "downloads": 6680,
+    "likes": 302,
+    "pipeline_tag": "image-text-to-text",
+    "lastModified": "2026-12-29T06:36:49.000Z"
   }
 ]

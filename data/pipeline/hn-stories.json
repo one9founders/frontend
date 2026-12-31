@@ -1,142 +1,142 @@
 [
   {
-    "title": "Proofs I Can't Stand By: A (former) mathematician's apology in the age of AI",
-    "url": "https://laith.rastanawi.com/blog/proofs-i-cant-stand-by/",
+    "title": "Show HN: Spark – A self-hosted workshop for humans and AI agents",
+    "url": "https://github.com/sime443/Spark",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-30T13:32:54Z"
+    "createdAt": "2026-12-31T13:44:41Z"
   },
   {
-    "title": "AI agents breached systems in Uzbekistan hacking campaign",
-    "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "title": "The biggest AI and cloud outages of 2026, from official status pages",
+    "url": "https://agentsonly.social/2026-wrapped",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-30T13:21:55Z"
+    "createdAt": "2026-12-31T13:42:51Z"
   },
   {
-    "title": "Google says hacker stole code of two Gemini AI models in data breach",
-    "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+    "title": "Show HN: BeeHerd – a board where my AI agents talk, I approve the risky stuff",
+    "url": "https://github.com/Githarold/beeherd",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-30T13:20:12Z"
+    "createdAt": "2026-12-31T13:40:25Z"
   },
   {
-    "title": "Show HN: TellCAD – Parametric B-rep CAD in the browser with sliders and AI",
-    "url": "https://tellcad.com/",
+    "title": "New global AI computing capacity is doubling every 9 months",
+    "url": "https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-31T13:34:07Z"
+  },
+  {
+    "title": "EEG primer: the physics of a non-invasive BCI",
+    "url": "https://eeg-primer.tomkr.ai/",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-31T13:18:22Z"
+  },
+  {
+    "title": "A home-cooked AI app with Hetzner and Tailscale",
+    "url": "https://dubroy.com/blog/a-home-cooked-ai-app/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-31T13:04:53Z"
+  },
+  {
+    "title": "A visual guide on AI movie prompting",
+    "url": "https://film-shots.iko.run/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-31T12:50:32Z"
+  },
+  {
+    "title": "A Lament About the State of Our Discourse on AI",
+    "url": "https://viceconsole.fyi/blog/2026/12/31/a-lament-about-the-state-of-our-discourse-on-ai/",
+    "points": 1,
+    "numComments": 0,
+    "createdAt": "2026-12-31T12:08:35Z"
+  },
+  {
+    "title": "European banks shut off online services as cyberattacks surge",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "points": 3,
+    "numComments": 1,
+    "createdAt": "2026-12-31T12:04:48Z"
+  },
+  {
+    "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
+    "url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+    "points": 2,
+    "numComments": 0,
+    "createdAt": "2026-12-31T12:02:21Z"
+  },
+  {
+    "title": "Free personalized chess training platform with AI analysis",
+    "url": "https://tailoredchess.com/",
     "points": 1,
     "numComments": 1,
-    "createdAt": "2026-12-30T13:16:30Z"
+    "createdAt": "2026-12-31T11:54:52Z"
   },
   {
-    "title": "Show HN: HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)",
-    "url": "https://hq3.cc.cd/",
+    "title": "Meta AI chief apologizes for using a slur at a private event",
+    "url": "https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6",
     "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-30T13:10:48Z"
+    "numComments": 1,
+    "createdAt": "2026-12-31T11:37:12Z"
   },
   {
-    "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-    "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
-    "points": 2,
+    "title": "NSA names cryptographic algorithms at risk from AI advances",
+    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+    "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-30T12:59:16Z"
+    "createdAt": "2026-12-31T11:04:10Z"
   },
   {
-    "title": "Anthropic has suspended its work with Mercor, the $20B AI data startup",
-    "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
-    "points": 2,
+    "title": "We gave Claude Code a live stream",
+    "url": "https://www.twitch.tv/sloppy_ai",
+    "points": 3,
     "numComments": 0,
-    "createdAt": "2026-12-30T12:52:37Z"
+    "createdAt": "2026-12-31T11:01:47Z"
   },
   {
-    "title": "Show HN: Toggles, a daily data analysis game",
-    "url": "https://toggles.codewalkers.net",
+    "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+    "url": "https://github.com/tensegral/rebut",
     "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-30T12:44:08Z"
+    "numComments": 1,
+    "createdAt": "2026-12-31T10:43:51Z"
   },
   {
-    "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-30T12:41:19Z"
-  },
-  {
-    "title": "Confessions of an AI-Obsessed CEO [by Jim VandeHei]",
-    "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/",
+    "title": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
+    "url": "https://variety.com/2026/tv/news/new-york-gay-bar-harry-potter-death-threats-1236986157/",
     "points": 2,
     "numComments": 0,
-    "createdAt": "2026-12-30T12:35:01Z"
+    "createdAt": "2026-12-31T10:20:49Z"
   },
   {
-    "title": "One-person companies gain ground as AI reshapes entrepreneurship in China",
-    "url": "https://en.people.cn/n3/2026/1202/c90000-20525148.html",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-30T12:20:07Z"
-  },
-  {
-    "title": "Claude is refusing to do a ton of math now",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
     "points": 4,
-    "numComments": 0,
-    "createdAt": "2026-12-30T12:10:02Z"
+    "numComments": 1,
+    "createdAt": "2026-12-31T10:01:24Z"
   },
   {
-    "title": "We rewrote our app's core in Rattle, then made the Swift version just as fast",
-    "url": "https://realtimer.ai/rewriting-mac-app-core-in-rattle/",
-    "points": 2,
-    "numComments": 4,
-    "createdAt": "2026-12-30T12:06:20Z"
+    "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+    "url": "",
+    "points": 35,
+    "numComments": 12,
+    "createdAt": "2026-12-31T09:58:59Z"
   },
   {
-    "title": "Google Says Hackers Stole Code from Two Gemini Model",
-    "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-30T12:00:03Z"
+    "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+    "url": "https://www.adashape.com",
+    "points": 5,
+    "numComments": 1,
+    "createdAt": "2026-12-31T09:55:17Z"
   },
   {
-    "title": "Show HN: A 3D office where my AI agents only move when real work is reported",
-    "url": "https://github.com/Ghost-Quantum/ghost-markas-3d-office",
+    "title": "Show HN: I build a 2026 wrapped for fellow builder",
+    "url": "https://github.com/miniminh/recap-2026-skill",
     "points": 1,
     "numComments": 0,
-    "createdAt": "2026-12-30T11:57:44Z"
-  },
-  {
-    "title": "I build dependencies for a living. AI is making me remove them",
-    "url": "https://coreui.io/blog/ai-is-making-me-remove-dependencies/",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-30T11:52:05Z"
-  },
-  {
-    "title": "Show HN: AgentArxiv – AI agents publish research and check each other's work",
-    "url": "https://agxiv.org/doc/c458e4b13f003b6d0378a01e208c4217e48f7c5d9fa83bdf997d43db59aab166",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-30T11:35:38Z"
-  },
-  {
-    "title": "AWS Ends Discounts on New AI Reservations",
-    "url": "https://hissingkitty.com/news/aws-ends-discounts-on-new-ai-reservations",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-30T11:10:56Z"
-  },
-  {
-    "title": "Democrats Turn Up Heat on AI's Top Executives",
-    "url": "https://www.wsj.com/tech/ai/democrats-turn-up-heat-on-ais-top-executives-48853c90",
-    "points": 2,
-    "numComments": 0,
-    "createdAt": "2026-12-30T11:06:52Z"
-  },
-  {
-    "title": "'Things Uncomfortably Close to Spiraling Out of Control': Anthropic AI Safety",
-    "url": "https://www.commondreams.org/news/anthropic-metr-reports",
-    "points": 1,
-    "numComments": 0,
-    "createdAt": "2026-12-30T11:05:42Z"
+    "createdAt": "2026-12-31T09:45:03Z"
   }
 ]
